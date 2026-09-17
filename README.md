@@ -21,6 +21,6 @@ No additional open-source license is asserted for this archive. The release may 
 
 ## Provenance
 
-The corresponding public course repository is <https://github.com/xinanli2001-cell/nlp>. The inspected upstream commit was `e7caa0143e186209bb3aca4ddf2403c7382b6eb0` (2026-04-24); it is not claimed to contain the complete Round 17 manuscript analysis. This candidate includes the local research code snapshot assembled on 2026-09-17 and is not yet a published Zenodo or OSF record.
+The corresponding public course repository is <https://github.com/xinanli2001-cell/nlp>. The inspected upstream commit was `e7caa0143e186209bb3aca4ddf2403c7382b6eb0` (2026-04-24); it is not claimed to contain the complete Round 17 manuscript analysis. This local research-code snapshot was assembled on 2026-09-17 and is distributed as a versioned GitHub Release; it is not a Zenodo or OSF record.
 
 The ZIP contains `evidence/FILE_MANIFEST.json` at the archive root. After extraction, run `python package/verify_manifest.py` to verify every package member against its listed SHA-256. The manifest and ZIP hashes are recorded separately in `evidence/HASHES.txt` and the GitHub Release description to avoid a self-reference cycle.

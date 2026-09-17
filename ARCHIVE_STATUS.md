@@ -13,4 +13,4 @@
 
 The candidate contains source code, dependency specifications, and reconstruction instructions. It does not contain review text, source-derived CSVs, volunteer or arbitration records, consent documents, contact information, API caches or keys, checkpoints, manuscript files, semantic-verification entry points/configuration, or internal audit bundles. It therefore cannot independently regenerate every reported result.
 
-No additional license was added. The author has authorized a clean public GitHub code release; the release should state that no broad reuse license is granted unless separately specified. Until the GitHub repository and versioned Release are created, this directory remains a local candidate and must not be cited as a persistent archive or DOI.
+No additional license was added. The author authorized a clean public GitHub code release; the v0.1.1 Release states that no broad reuse license is granted unless separately specified. This is a versioned GitHub code release, not a DOI or claim of DOI-style long-term preservation.

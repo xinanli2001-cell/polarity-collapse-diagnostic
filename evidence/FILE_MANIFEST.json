@@ -1,7 +1,7 @@
 {
   "schema": "round17-code-archive-candidate-v1",
   "created_utc": "2026-09-17",
-  "status": "LOCAL_CANDIDATE_NOT_PUBLISHED",
+  "status": "PUBLISHED_GITHUB_RELEASE_V0.1.1",
   "upstream_course_repository": "https://github.com/xinanli2001-cell/nlp",
   "upstream_course_commit": "e7caa0143e186209bb3aca4ddf2403c7382b6eb0",
   "upstream_course_commit_url": "https://github.com/xinanli2001-cell/nlp/commit/e7caa0143e186209bb3aca4ddf2403c7382b6eb0",
@@ -21,8 +21,8 @@
   "files": [
     {
       "path": "ARCHIVE_README.md",
-      "bytes": 3550,
-      "sha256": "6ff70f18a6754597261b66ba7f9c3809ba6ff97a9e04901b9d80f6812150a830"
+      "bytes": 3566,
+      "sha256": "3cc783bafab465a22dfb61bb831c8530cf9bd101075bc2ff53764c46b4f6839d"
     },
     {
       "path": "LICENSE_STATUS.md",
@@ -466,5 +466,5 @@
     }
   ],
   "file_count": 89,
-  "total_bytes": 409521
+  "total_bytes": 409537
 }
