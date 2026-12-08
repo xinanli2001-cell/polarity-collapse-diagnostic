@@ -2,6 +2,11 @@
 
 This is a code-only archive candidate for the manuscript *Polarity Collapse under Cue–Fact Conflict: A Human-Validated, Stratified Diagnostic of Sentiment Models*. It contains the local Python source used for data loading, model training/evaluation, intervention analysis, statistical checks, and figure generation, together with dependency specifications and reproducibility notes. The public course repository is provenance context; this candidate's file set and hashes are authoritative for this local snapshot.
 
+
+## Revision update (v0.2.0)
+
+Release v0.2.0 adds [`reproduction/`](reproduction/README.md) for the major revision of manuscript APIN-D-26-13472. It contains the authored probes, anonymized volunteer labels, item-level predictions for every reported run, primary-probe LLM log-probability caches, and the revision analysis scripts. From these files, every data-based table and figure in the revised manuscript can be regenerated without retraining models or calling an API. Its README maps each table to its script and output and lists the exceptions. Third-party review text is still excluded. The sections below describe the v0.1.x code archive and remain unchanged.
+
 ## Scope and exclusions
 
 The archive intentionally excludes the 814 source-derived review records, all pre-generated train/validation/test and intervention CSV files, mined review clauses, volunteer annotation workbooks, arbitration records, consent forms, contact details, API caches, model checkpoints, manuscript files, internal audit ledgers, and internal semantic-verification entry points/configuration. It retains code that constructs the author's synthetic probe templates, because that code contains no volunteer answers or source-text records. The excluded materials are either privacy-sensitive, derived from third-party text, or outside this code release. Consequently this package is a source-code and reconstruction-path archive; it is **not** a complete data-and-results replication package.

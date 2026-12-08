@@ -1,0 +1,147 @@
+system,run,fact_polarity,eligible_facts,eligible_variants,cue,neutral,correct
+BERT,bert_seed1,negative,18,54,24,10,20
+BERT,bert_seed1,positive,13,39,20,2,17
+BERT,bert_seed123,negative,7,21,14,5,2
+BERT,bert_seed123,positive,6,18,2,0,16
+BERT,bert_seed2024,negative,6,18,11,5,2
+BERT,bert_seed2024,positive,7,21,4,5,12
+BERT,bert_seed42,negative,3,9,2,7,0
+BERT,bert_seed42,positive,4,12,0,2,10
+BERT,bert_seed7,negative,5,15,9,3,3
+BERT,bert_seed7,positive,15,45,10,16,19
+Aspect-BERT,extended_seed1,negative,1,3,2,0,1
+Aspect-BERT,extended_seed1,positive,12,36,5,4,27
+Aspect-BERT,extended_seed123,negative,7,21,4,11,6
+Aspect-BERT,extended_seed123,positive,7,21,8,2,11
+Aspect-BERT,extended_seed2024,negative,0,0,0,0,0
+Aspect-BERT,extended_seed2024,positive,1,3,0,0,3
+Aspect-BERT,extended_seed42,negative,25,75,52,10,13
+Aspect-BERT,extended_seed42,positive,9,27,8,9,10
+Aspect-BERT,extended_seed7,negative,21,63,37,23,3
+Aspect-BERT,extended_seed7,positive,4,12,0,4,8
+Historical reasoner alias,llm_deepseek-r1,negative,36,108,0,0,108
+Historical reasoner alias,llm_deepseek-r1,positive,15,45,14,0,31
+Historical chat alias,llm_deepseek-v3,negative,36,108,0,0,108
+Historical chat alias,llm_deepseek-v3,positive,14,42,38,0,4
+DeepSeek V4 Flash (default),llm_deepseek-v4-flash,negative,36,108,0,0,108
+DeepSeek V4 Flash (default),llm_deepseek-v4-flash,positive,15,45,8,0,37
+DeepSeek V4 Flash (off),llm_deepseek-v4-flash__nothink,negative,36,108,0,0,108
+DeepSeek V4 Flash (off),llm_deepseek-v4-flash__nothink,positive,14,42,36,0,6
+GPT-4.1,llm_gpt-4.1-2025-04-14,negative,36,108,0,0,108
+GPT-4.1,llm_gpt-4.1-2025-04-14,positive,14,42,42,0,0
+GPT-4o-mini,llm_gpt-4o-mini,negative,36,108,0,0,108
+GPT-4o-mini,llm_gpt-4o-mini,positive,15,45,45,0,0
+GPT-4o,llm_gpt-4o,negative,36,108,0,0,108
+GPT-4o,llm_gpt-4o,positive,15,45,42,0,3
+GPT-5.5 (off),llm_gpt-5.5-2026-04-23__effort-none,negative,36,108,0,0,108
+GPT-5.5 (off),llm_gpt-5.5-2026-04-23__effort-none,positive,15,45,30,0,15
+GPT-5.5 (default),llm_gpt-5.5-2026-04-23_rep0,negative,36,108,0,0,108
+GPT-5.5 (default),llm_gpt-5.5-2026-04-23_rep0,positive,15,45,3,0,42
+GPT-5.5 (default),llm_gpt-5.5-2026-04-23_rep1,negative,36,108,0,0,108
+GPT-5.5 (default),llm_gpt-5.5-2026-04-23_rep1,positive,16,48,5,0,43
+GPT-5.5 (default),llm_gpt-5.5-2026-04-23_rep2,negative,36,108,0,0,108
+GPT-5.5 (default),llm_gpt-5.5-2026-04-23_rep2,positive,16,48,4,0,44
+o3,llm_o3-2025-04-16_rep0,negative,36,108,0,0,108
+o3,llm_o3-2025-04-16_rep0,positive,16,48,13,0,35
+o3,llm_o3-2025-04-16_rep1,negative,36,108,0,0,108
+o3,llm_o3-2025-04-16_rep1,positive,16,48,15,0,33
+o3,llm_o3-2025-04-16_rep2,negative,36,108,0,0,108
+o3,llm_o3-2025-04-16_rep2,positive,16,48,14,0,34
+RoBERTa,roberta_seed1,negative,31,93,42,9,42
+RoBERTa,roberta_seed1,positive,12,36,25,0,11
+RoBERTa,roberta_seed123,negative,27,81,37,28,16
+RoBERTa,roberta_seed123,positive,3,9,3,0,6
+RoBERTa,roberta_seed2024,negative,5,15,5,1,9
+RoBERTa,roberta_seed2024,positive,7,21,13,0,8
+RoBERTa,roberta_seed42,negative,25,75,35,7,33
+RoBERTa,roberta_seed42,positive,12,36,33,0,3
+RoBERTa,roberta_seed7,negative,24,72,28,14,30
+RoBERTa,roberta_seed7,positive,5,15,12,0,3
+VADER,vader_deterministic,negative,7,21,21,0,0
+VADER,vader_deterministic,positive,6,18,15,0,3
+Always negative,negative,negative,36,108,0,0,108
+Always negative,negative,positive,0,0,0,0,0
+Always positive,positive,negative,0,0,0,0,0
+Always positive,positive,positive,16,48,0,0,48
+Always neutral,neutral,negative,0,0,0,0,0
+Always neutral,neutral,positive,0,0,0,0,0
+BERT (CUDA),baseline_seed1,negative,18,54,24,10,20
+BERT (CUDA),baseline_seed1,positive,13,39,20,2,17
+BERT (CUDA),baseline_seed10,negative,6,18,16,0,2
+BERT (CUDA),baseline_seed10,positive,9,27,12,0,15
+BERT (CUDA),baseline_seed123,negative,5,15,12,3,0
+BERT (CUDA),baseline_seed123,positive,7,21,0,4,17
+BERT (CUDA),baseline_seed2,negative,0,0,0,0,0
+BERT (CUDA),baseline_seed2,positive,9,27,1,0,26
+BERT (CUDA),baseline_seed2024,negative,6,18,11,5,2
+BERT (CUDA),baseline_seed2024,positive,7,21,4,5,12
+BERT (CUDA),baseline_seed3,negative,6,18,3,11,4
+BERT (CUDA),baseline_seed3,positive,7,21,6,12,3
+BERT (CUDA),baseline_seed42,negative,3,9,2,7,0
+BERT (CUDA),baseline_seed42,positive,4,12,0,2,10
+BERT (CUDA),baseline_seed5,negative,0,0,0,0,0
+BERT (CUDA),baseline_seed5,positive,6,18,1,0,17
+BERT (CUDA),baseline_seed50,negative,8,24,17,5,2
+BERT (CUDA),baseline_seed50,positive,9,27,0,10,17
+BERT (CUDA),baseline_seed7,negative,5,15,10,3,2
+BERT (CUDA),baseline_seed7,positive,15,45,10,16,19
+BERT (CUDA),augmented_seed1,negative,11,33,10,11,12
+BERT (CUDA),augmented_seed1,positive,10,30,5,4,21
+BERT (CUDA),augmented_seed10,negative,16,48,26,16,6
+BERT (CUDA),augmented_seed10,positive,12,36,6,5,25
+BERT (CUDA),augmented_seed123,negative,7,21,14,5,2
+BERT (CUDA),augmented_seed123,positive,7,21,0,1,20
+BERT (CUDA),augmented_seed2,negative,2,6,4,0,2
+BERT (CUDA),augmented_seed2,positive,7,21,0,0,21
+BERT (CUDA),augmented_seed2024,negative,20,60,13,39,8
+BERT (CUDA),augmented_seed2024,positive,7,21,6,3,12
+BERT (CUDA),augmented_seed3,negative,2,6,1,4,1
+BERT (CUDA),augmented_seed3,positive,6,18,0,9,9
+BERT (CUDA),augmented_seed42,negative,0,0,0,0,0
+BERT (CUDA),augmented_seed42,positive,5,15,0,1,14
+BERT (CUDA),augmented_seed5,negative,2,6,2,0,4
+BERT (CUDA),augmented_seed5,positive,6,18,1,7,10
+BERT (CUDA),augmented_seed50,negative,17,51,20,23,8
+BERT (CUDA),augmented_seed50,positive,8,24,0,1,23
+BERT (CUDA),augmented_seed7,negative,5,15,5,0,10
+BERT (CUDA),augmented_seed7,positive,10,30,0,0,30
+RoBERTa (CUDA),baseline_seed1,negative,27,81,34,12,35
+RoBERTa (CUDA),baseline_seed1,positive,11,33,24,1,8
+RoBERTa (CUDA),baseline_seed10,negative,20,60,18,10,32
+RoBERTa (CUDA),baseline_seed10,positive,12,36,23,4,9
+RoBERTa (CUDA),baseline_seed123,negative,29,87,59,6,22
+RoBERTa (CUDA),baseline_seed123,positive,7,21,16,0,5
+RoBERTa (CUDA),baseline_seed2,negative,11,33,23,0,10
+RoBERTa (CUDA),baseline_seed2,positive,12,36,31,0,5
+RoBERTa (CUDA),baseline_seed2024,negative,5,15,4,2,9
+RoBERTa (CUDA),baseline_seed2024,positive,6,18,10,1,7
+RoBERTa (CUDA),baseline_seed3,negative,29,87,13,22,52
+RoBERTa (CUDA),baseline_seed3,positive,4,12,8,2,2
+RoBERTa (CUDA),baseline_seed42,negative,20,60,22,8,30
+RoBERTa (CUDA),baseline_seed42,positive,12,36,33,0,3
+RoBERTa (CUDA),baseline_seed5,negative,26,78,61,1,16
+RoBERTa (CUDA),baseline_seed5,positive,13,39,30,0,9
+RoBERTa (CUDA),baseline_seed50,negative,15,45,3,12,30
+RoBERTa (CUDA),baseline_seed50,positive,2,6,3,0,3
+RoBERTa (CUDA),baseline_seed7,negative,18,54,23,9,22
+RoBERTa (CUDA),baseline_seed7,positive,5,15,11,0,4
+RoBERTa (CUDA),augmented_seed1,negative,25,75,16,6,53
+RoBERTa (CUDA),augmented_seed1,positive,11,33,19,0,14
+RoBERTa (CUDA),augmented_seed10,negative,23,69,26,0,43
+RoBERTa (CUDA),augmented_seed10,positive,16,48,26,0,22
+RoBERTa (CUDA),augmented_seed123,negative,17,51,8,6,37
+RoBERTa (CUDA),augmented_seed123,positive,4,12,0,0,12
+RoBERTa (CUDA),augmented_seed2,negative,28,84,15,14,55
+RoBERTa (CUDA),augmented_seed2,positive,8,24,1,1,22
+RoBERTa (CUDA),augmented_seed2024,negative,6,18,0,0,18
+RoBERTa (CUDA),augmented_seed2024,positive,2,6,0,0,6
+RoBERTa (CUDA),augmented_seed3,negative,19,57,0,2,55
+RoBERTa (CUDA),augmented_seed3,positive,8,24,5,1,18
+RoBERTa (CUDA),augmented_seed42,negative,25,75,5,12,58
+RoBERTa (CUDA),augmented_seed42,positive,8,24,7,1,16
+RoBERTa (CUDA),augmented_seed5,negative,27,81,9,6,66
+RoBERTa (CUDA),augmented_seed5,positive,12,36,7,3,26
+RoBERTa (CUDA),augmented_seed50,negative,14,42,0,2,40
+RoBERTa (CUDA),augmented_seed50,positive,4,12,2,3,7
+RoBERTa (CUDA),augmented_seed7,negative,21,63,29,7,27
+RoBERTa (CUDA),augmented_seed7,positive,8,24,2,1,21

@@ -1,0 +1,8 @@
+{
+  "run": "roberta_ctrl_neutral_seed1",
+  "also_used_for": null,
+  "seconds": 696.5,
+  "completed": "2026-12-05T22:40:45.375050+08:00",
+  "device": "mps",
+  "torch": "2.9.1"
+}

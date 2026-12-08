@@ -1,0 +1,1660 @@
+{
+  "main": {
+    "BERT": {
+      "cce": {
+        "negative": 0.6685185185185184,
+        "positive": 0.3333333333333333,
+        "positive_sd": 0.16204530402191714,
+        "macro": 0.500925925925926,
+        "pooled": 0.5653846153846154,
+        "pooled_sd": 0.1148849580370249,
+        "sd": 0.12353229992111266,
+        "negative_sd": 0.11138084543478205,
+        "ci": [
+          0.36110532407407414,
+          0.6472222222222221
+        ]
+      },
+      "cr": {
+        "negative": 0.05,
+        "positive": 0.3416666666666666,
+        "positive_sd": 0.058184333515703936,
+        "macro": 0.19583333333333333,
+        "pooled": 0.13974358974358975,
+        "pooled_sd": 0.059342496466836495,
+        "sd": 0.052788437032764486,
+        "negative_sd": 0.07624144018607,
+        "ci": [
+          0.09467592592592593,
+          0.3087962962962963
+        ]
+      },
+      "neutral": {
+        "negative": 0.28148148148148144,
+        "positive": 0.32499999999999996,
+        "positive_sd": 0.19241249815031358,
+        "macro": 0.30324074074074076,
+        "pooled": 0.2948717948717948,
+        "pooled_sd": 0.1554404570895146,
+        "sd": 0.1654748572120295,
+        "negative_sd": 0.13990369997784086,
+        "ci": [
+          0.15717592592592594,
+          0.46967592592592583
+        ]
+      },
+      "bfa": {
+        "negative": 0.21666666666666665,
+        "positive": 0.5625,
+        "positive_sd": 0.29646353064078557,
+        "macro": 0.38958333333333334,
+        "pooled": 0.3230769230769231,
+        "pooled_sd": 0.1764626114916071,
+        "sd": 0.20096039184253742,
+        "negative_sd": 0.1636297386113682,
+        "ci": [
+          0.20625,
+          0.5729340277777776
+        ]
+      },
+      "conflict_neg_rate": {
+        "mean": 0.1371794871794872,
+        "sd": 0.09600415698867343
+      },
+      "flip": 0.4337552742616033,
+      "flip_sd": 0.10518522739515052,
+      "leave_positive_out": [
+        0.47870370370370363,
+        0.512037037037037
+      ],
+      "runs": 5
+    },
+    "Aspect-BERT": {
+      "cce": {
+        "negative": 0.6277777777777778,
+        "positive": 0.24999999999999994,
+        "positive_sd": 0.18102236663523713,
+        "macro": 0.43888888888888883,
+        "pooled": 0.5115384615384615,
+        "pooled_sd": 0.14436603343855633,
+        "sd": 0.148863921200949,
+        "negative_sd": 0.14806131714636536,
+        "ci": [
+          0.2935185185185185,
+          0.5858854166666665
+        ]
+      },
+      "cr": {
+        "negative": 0.05,
+        "positive": 0.2833333333333333,
+        "positive_sd": 0.19576683268055847,
+        "macro": 0.16666666666666666,
+        "pooled": 0.12179487179487178,
+        "pooled_sd": 0.06692504172378558,
+        "sd": 0.10004379506531105,
+        "negative_sd": 0.04273326207116417,
+        "ci": [
+          0.060879629629629624,
+          0.2900462962962963
+        ]
+      },
+      "neutral": {
+        "negative": 0.3222222222222222,
+        "positive": 0.4666666666666666,
+        "positive_sd": 0.2851199796187173,
+        "macro": 0.3944444444444445,
+        "pooled": 0.3666666666666666,
+        "pooled_sd": 0.19429528419958092,
+        "sd": 0.21447262066621026,
+        "negative_sd": 0.17524233661763897,
+        "ci": [
+          0.22199074074074077,
+          0.5930555555555554
+        ]
+      },
+      "bfa": {
+        "negative": 0.3,
+        "positive": 0.4125,
+        "positive_sd": 0.26736562045259293,
+        "macro": 0.35625000000000007,
+        "pooled": 0.33461538461538465,
+        "pooled_sd": 0.24195639980848624,
+        "sd": 0.21567783169193197,
+        "negative_sd": 0.3205897343611891,
+        "ci": [
+          0.1652777777777778,
+          0.5486111111111112
+        ]
+      },
+      "conflict_neg_rate": {
+        "mean": 0.11153846153846154,
+        "sd": 0.07619851060061134
+      },
+      "flip": 0.4548523206751055,
+      "flip_sd": 0.13921333323910703,
+      "leave_positive_out": [
+        0.42055555555555557,
+        0.4472222222222222
+      ],
+      "runs": 5
+    },
+    "Historical reasoner alias": {
+      "cce": {
+        "negative": 0.0,
+        "positive": 0.29166666666666663,
+        "positive_sd": null,
+        "macro": 0.14583333333333331,
+        "pooled": 0.08974358974358973,
+        "pooled_sd": null,
+        "sd": null,
+        "negative_sd": null,
+        "ci": [
+          0.07291666666666666,
+          0.22916666666666663
+        ]
+      },
+      "cr": {
+        "negative": 1.0,
+        "positive": 0.7083333333333333,
+        "positive_sd": null,
+        "macro": 0.8541666666666666,
+        "pooled": 0.9102564102564101,
+        "pooled_sd": null,
+        "sd": null,
+        "negative_sd": null,
+        "ci": [
+          0.7708333333333335,
+          0.9270833333333334
+        ]
+      },
+      "neutral": {
+        "negative": 0.0,
+        "positive": 0.0,
+        "positive_sd": null,
+        "macro": 0.0,
+        "pooled": 0.0,
+        "pooled_sd": null,
+        "sd": null,
+        "negative_sd": null,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "bfa": {
+        "negative": 1.0,
+        "positive": 0.9375,
+        "positive_sd": null,
+        "macro": 0.96875,
+        "pooled": 0.9807692307692307,
+        "pooled_sd": null,
+        "sd": null,
+        "negative_sd": null,
+        "ci": [
+          0.90625,
+          1.0
+        ]
+      },
+      "conflict_neg_rate": {
+        "mean": 0.782051282051282,
+        "sd": null
+      },
+      "flip": 0.38396624472573837,
+      "flip_sd": null,
+      "leave_positive_out": [
+        0.1222222222222222,
+        0.15555555555555553
+      ],
+      "runs": 1,
+      "delta_pi": {
+        "overall": 0.3333372147472257,
+        "positive_cue": 0.29113857544430144,
+        "negative_cue": 0.37553585405015,
+        "sd": null,
+        "ci": [
+          0.24262342579802595,
+          0.42405314221959833
+        ],
+        "cached_top_logprobs_lengths": [
+          10
+        ]
+      }
+    },
+    "Historical chat alias": {
+      "cce": {
+        "negative": 0.0,
+        "positive": 0.8125,
+        "positive_sd": null,
+        "macro": 0.40625,
+        "pooled": 0.25,
+        "pooled_sd": null,
+        "sd": null,
+        "negative_sd": null,
+        "ci": [
+          0.32291666666666663,
+          0.47916666666666663
+        ]
+      },
+      "cr": {
+        "negative": 1.0,
+        "positive": 0.1875,
+        "positive_sd": null,
+        "macro": 0.59375,
+        "pooled": 0.75,
+        "pooled_sd": null,
+        "sd": null,
+        "negative_sd": null,
+        "ci": [
+          0.5208333333333335,
+          0.6770833333333333
+        ]
+      },
+      "neutral": {
+        "negative": 0.0,
+        "positive": 0.0,
+        "positive_sd": null,
+        "macro": 0.0,
+        "pooled": 0.0,
+        "pooled_sd": null,
+        "sd": null,
+        "negative_sd": null,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "bfa": {
+        "negative": 1.0,
+        "positive": 0.875,
+        "positive_sd": null,
+        "macro": 0.9375,
+        "pooled": 0.9615384615384616,
+        "pooled_sd": null,
+        "sd": null,
+        "negative_sd": null,
+        "ci": [
+          0.84375,
+          1.0
+        ]
+      },
+      "conflict_neg_rate": {
+        "mean": 0.9423076923076923,
+        "sd": null
+      },
+      "flip": 0.41561181434599154,
+      "flip_sd": null,
+      "leave_positive_out": [
+        0.4,
+        0.43333333333333335
+      ],
+      "runs": 1,
+      "delta_pi": {
+        "overall": 0.3881856540084388,
+        "positive_cue": 0.2911392405063291,
+        "negative_cue": 0.48523206751054854,
+        "sd": null,
+        "ci": [
+          0.29957805907173,
+          0.47679324894514774
+        ],
+        "cached_top_logprobs_lengths": [
+          10
+        ]
+      }
+    },
+    "DeepSeek V4 Flash (default)": {
+      "cce": {
+        "negative": 0.0,
+        "positive": 0.1875,
+        "positive_sd": null,
+        "macro": 0.09375,
+        "pooled": 0.057692307692307696,
+        "pooled_sd": null,
+        "sd": null,
+        "negative_sd": null,
+        "ci": [
+          0.03125,
+          0.17708333333333331
+        ]
+      },
+      "cr": {
+        "negative": 1.0,
+        "positive": 0.8125,
+        "positive_sd": null,
+        "macro": 0.90625,
+        "pooled": 0.9423076923076923,
+        "pooled_sd": null,
+        "sd": null,
+        "negative_sd": null,
+        "ci": [
+          0.8229166666666667,
+          0.9687500000000001
+        ]
+      },
+      "neutral": {
+        "negative": 0.0,
+        "positive": 0.0,
+        "positive_sd": null,
+        "macro": 0.0,
+        "pooled": 0.0,
+        "pooled_sd": null,
+        "sd": null,
+        "negative_sd": null,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "bfa": {
+        "negative": 1.0,
+        "positive": 0.9375,
+        "positive_sd": null,
+        "macro": 0.96875,
+        "pooled": 0.9807692307692307,
+        "pooled_sd": null,
+        "sd": null,
+        "negative_sd": null,
+        "ci": [
+          0.90625,
+          1.0
+        ]
+      },
+      "conflict_neg_rate": {
+        "mean": 0.75,
+        "sd": null
+      },
+      "flip": 0.3691983122362869,
+      "flip_sd": null,
+      "leave_positive_out": [
+        0.06666666666666667,
+        0.1
+      ],
+      "runs": 1,
+      "delta_pi": {
+        "overall": 0.32700552674563743,
+        "positive_cue": 0.2995779016774408,
+        "negative_cue": 0.35443315181383406,
+        "sd": null,
+        "ci": [
+          0.23417933688172185,
+          0.4219414873235607
+        ],
+        "cached_top_logprobs_lengths": [
+          10
+        ]
+      }
+    },
+    "DeepSeek V4 Flash (off)": {
+      "cce": {
+        "negative": 0.0,
+        "positive": 0.8125,
+        "positive_sd": null,
+        "macro": 0.40625,
+        "pooled": 0.25,
+        "pooled_sd": null,
+        "sd": null,
+        "negative_sd": null,
+        "ci": [
+          0.3125,
+          0.47916666666666663
+        ]
+      },
+      "cr": {
+        "negative": 1.0,
+        "positive": 0.1875,
+        "positive_sd": null,
+        "macro": 0.59375,
+        "pooled": 0.75,
+        "pooled_sd": null,
+        "sd": null,
+        "negative_sd": null,
+        "ci": [
+          0.5208333333333334,
+          0.6875
+        ]
+      },
+      "neutral": {
+        "negative": 0.0,
+        "positive": 0.0,
+        "positive_sd": null,
+        "macro": 0.0,
+        "pooled": 0.0,
+        "pooled_sd": null,
+        "sd": null,
+        "negative_sd": null,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "bfa": {
+        "negative": 1.0,
+        "positive": 0.875,
+        "positive_sd": null,
+        "macro": 0.9375,
+        "pooled": 0.9615384615384616,
+        "pooled_sd": null,
+        "sd": null,
+        "negative_sd": null,
+        "ci": [
+          0.84375,
+          1.0
+        ]
+      },
+      "conflict_neg_rate": {
+        "mean": 0.9423076923076923,
+        "sd": null
+      },
+      "flip": 0.40717299578059074,
+      "flip_sd": null,
+      "leave_positive_out": [
+        0.4,
+        0.43333333333333335
+      ],
+      "runs": 1,
+      "delta_pi": {
+        "overall": 0.38818565400843885,
+        "positive_cue": 0.28270042194092826,
+        "negative_cue": 0.4936708860759494,
+        "sd": null,
+        "ci": [
+          0.29957805907172996,
+          0.47679324894514774
+        ],
+        "cached_top_logprobs_lengths": [
+          10
+        ]
+      }
+    },
+    "GPT-4.1": {
+      "cce": {
+        "negative": 0.0,
+        "positive": 1.0,
+        "positive_sd": null,
+        "macro": 0.5,
+        "pooled": 0.3076923076923077,
+        "pooled_sd": null,
+        "sd": null,
+        "negative_sd": null,
+        "ci": [
+          0.5,
+          0.5
+        ]
+      },
+      "cr": {
+        "negative": 1.0,
+        "positive": 0.0,
+        "positive_sd": null,
+        "macro": 0.5,
+        "pooled": 0.6923076923076923,
+        "pooled_sd": null,
+        "sd": null,
+        "negative_sd": null,
+        "ci": [
+          0.5,
+          0.5000000000000001
+        ]
+      },
+      "neutral": {
+        "negative": 0.0,
+        "positive": 0.0,
+        "positive_sd": null,
+        "macro": 0.0,
+        "pooled": 0.0,
+        "pooled_sd": null,
+        "sd": null,
+        "negative_sd": null,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "bfa": {
+        "negative": 1.0,
+        "positive": 0.875,
+        "positive_sd": null,
+        "macro": 0.9375,
+        "pooled": 0.9615384615384616,
+        "pooled_sd": null,
+        "sd": null,
+        "negative_sd": null,
+        "ci": [
+          0.84375,
+          1.0
+        ]
+      },
+      "conflict_neg_rate": {
+        "mean": 1.0,
+        "sd": null
+      },
+      "flip": 0.41350210970464135,
+      "flip_sd": null,
+      "leave_positive_out": [
+        0.5,
+        0.5
+      ],
+      "runs": 1,
+      "delta_pi": {
+        "overall": 0.3917481423473985,
+        "positive_cue": 0.23948522749366868,
+        "negative_cue": 0.5440110572011283,
+        "sd": null,
+        "ci": [
+          0.3059736862440359,
+          0.47843451559415007
+        ],
+        "cached_top_logprobs_lengths": [
+          10
+        ]
+      }
+    },
+    "GPT-4o-mini": {
+      "cce": {
+        "negative": 0.0,
+        "positive": 1.0,
+        "positive_sd": null,
+        "macro": 0.5,
+        "pooled": 0.3076923076923077,
+        "pooled_sd": null,
+        "sd": null,
+        "negative_sd": null,
+        "ci": [
+          0.5,
+          0.5
+        ]
+      },
+      "cr": {
+        "negative": 1.0,
+        "positive": 0.0,
+        "positive_sd": null,
+        "macro": 0.5,
+        "pooled": 0.6923076923076923,
+        "pooled_sd": null,
+        "sd": null,
+        "negative_sd": null,
+        "ci": [
+          0.5,
+          0.5000000000000001
+        ]
+      },
+      "neutral": {
+        "negative": 0.0,
+        "positive": 0.0,
+        "positive_sd": null,
+        "macro": 0.0,
+        "pooled": 0.0,
+        "pooled_sd": null,
+        "sd": null,
+        "negative_sd": null,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "bfa": {
+        "negative": 1.0,
+        "positive": 0.9375,
+        "positive_sd": null,
+        "macro": 0.96875,
+        "pooled": 0.9807692307692307,
+        "pooled_sd": null,
+        "sd": null,
+        "negative_sd": null,
+        "ci": [
+          0.90625,
+          1.0
+        ]
+      },
+      "conflict_neg_rate": {
+        "mean": 1.0,
+        "sd": null
+      },
+      "flip": 0.3924050632911392,
+      "flip_sd": null,
+      "leave_positive_out": [
+        0.5,
+        0.5
+      ],
+      "runs": 1,
+      "delta_pi": {
+        "overall": 0.3808022150357124,
+        "positive_cue": 0.21749888037613313,
+        "negative_cue": 0.5441055496952918,
+        "sd": null,
+        "ci": [
+          0.29737523869404686,
+          0.4654516500164396
+        ],
+        "cached_top_logprobs_lengths": [
+          20
+        ]
+      }
+    },
+    "GPT-4o": {
+      "cce": {
+        "negative": 0.0,
+        "positive": 0.9375,
+        "positive_sd": null,
+        "macro": 0.46875,
+        "pooled": 0.28846153846153844,
+        "pooled_sd": null,
+        "sd": null,
+        "negative_sd": null,
+        "ci": [
+          0.41666666666666663,
+          0.5
+        ]
+      },
+      "cr": {
+        "negative": 1.0,
+        "positive": 0.0625,
+        "positive_sd": null,
+        "macro": 0.53125,
+        "pooled": 0.7115384615384616,
+        "pooled_sd": null,
+        "sd": null,
+        "negative_sd": null,
+        "ci": [
+          0.5,
+          0.5833333333333334
+        ]
+      },
+      "neutral": {
+        "negative": 0.0,
+        "positive": 0.0,
+        "positive_sd": null,
+        "macro": 0.0,
+        "pooled": 0.0,
+        "pooled_sd": null,
+        "sd": null,
+        "negative_sd": null,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "bfa": {
+        "negative": 1.0,
+        "positive": 0.9375,
+        "positive_sd": null,
+        "macro": 0.96875,
+        "pooled": 0.9807692307692307,
+        "pooled_sd": null,
+        "sd": null,
+        "negative_sd": null,
+        "ci": [
+          0.90625,
+          1.0
+        ]
+      },
+      "conflict_neg_rate": {
+        "mean": 0.9807692307692307,
+        "sd": null
+      },
+      "flip": 0.35654008438818563,
+      "flip_sd": null,
+      "leave_positive_out": [
+        0.4666666666666667,
+        0.4888888888888889
+      ],
+      "runs": 1,
+      "delta_pi": {
+        "overall": 0.3295109042562524,
+        "positive_cue": 0.1372736023690866,
+        "negative_cue": 0.5217482061434182,
+        "sd": null,
+        "ci": [
+          0.2569583037828105,
+          0.4056646754836947
+        ],
+        "cached_top_logprobs_lengths": [
+          20
+        ]
+      }
+    },
+    "GPT-5.5 (off)": {
+      "cce": {
+        "negative": 0.0,
+        "positive": 0.6875,
+        "positive_sd": null,
+        "macro": 0.34375,
+        "pooled": 0.21153846153846154,
+        "pooled_sd": null,
+        "sd": null,
+        "negative_sd": null,
+        "ci": [
+          0.21875,
+          0.4375
+        ]
+      },
+      "cr": {
+        "negative": 1.0,
+        "positive": 0.3125,
+        "positive_sd": null,
+        "macro": 0.65625,
+        "pooled": 0.7884615384615384,
+        "pooled_sd": null,
+        "sd": null,
+        "negative_sd": null,
+        "ci": [
+          0.5625,
+          0.78125
+        ]
+      },
+      "neutral": {
+        "negative": 0.0,
+        "positive": 0.0,
+        "positive_sd": null,
+        "macro": 0.0,
+        "pooled": 0.0,
+        "pooled_sd": null,
+        "sd": null,
+        "negative_sd": null,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "bfa": {
+        "negative": 1.0,
+        "positive": 0.9375,
+        "positive_sd": null,
+        "macro": 0.96875,
+        "pooled": 0.9807692307692307,
+        "pooled_sd": null,
+        "sd": null,
+        "negative_sd": null,
+        "ci": [
+          0.90625,
+          1.0
+        ]
+      },
+      "conflict_neg_rate": {
+        "mean": 0.9038461538461539,
+        "sd": null
+      },
+      "flip": 0.37763713080168776,
+      "flip_sd": null,
+      "leave_positive_out": [
+        0.3333333333333333,
+        0.36666666666666664
+      ],
+      "runs": 1,
+      "delta_pi": {
+        "overall": 0.3545590437219882,
+        "positive_cue": 0.2269616076004835,
+        "negative_cue": 0.48215647984349286,
+        "sd": null,
+        "ci": [
+          0.26919696452209113,
+          0.44212474005004126
+        ],
+        "cached_top_logprobs_lengths": [
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    "GPT-5.5 (default)": {
+      "cce": {
+        "negative": 0.0,
+        "positive": 0.09722222222222221,
+        "positive_sd": 0.0120281306081172,
+        "macro": 0.048611111111111105,
+        "pooled": 0.02991452991452991,
+        "pooled_sd": 0.0037009632640360615,
+        "sd": 0.0060140653040586,
+        "negative_sd": 0.0,
+        "ci": [
+          0.0,
+          0.125
+        ]
+      },
+      "cr": {
+        "negative": 1.0,
+        "positive": 0.9027777777777777,
+        "positive_sd": 0.012028130608117226,
+        "macro": 0.9513888888888888,
+        "pooled": 0.9700854700854701,
+        "pooled_sd": 0.0037009632640361135,
+        "sd": 0.00601406530405858,
+        "negative_sd": 0.0,
+        "ci": [
+          0.8750000000000001,
+          1.0
+        ]
+      },
+      "neutral": {
+        "negative": 0.0,
+        "positive": 0.0,
+        "positive_sd": 0.0,
+        "macro": 0.0,
+        "pooled": 0.0,
+        "pooled_sd": 0.0,
+        "sd": 0.0,
+        "negative_sd": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "bfa": {
+        "negative": 1.0,
+        "positive": 0.9791666666666666,
+        "positive_sd": 0.03608439182435161,
+        "macro": 0.9895833333333334,
+        "pooled": 0.9935897435897436,
+        "pooled_sd": 0.011102889792108212,
+        "sd": 0.018042195912175808,
+        "negative_sd": 0.0,
+        "ci": [
+          0.9375000000000001,
+          1.0
+        ]
+      },
+      "conflict_neg_rate": {
+        "mean": 0.7222222222222222,
+        "sd": 0.0037009632640360494
+      },
+      "flip": 0.3544303797468354,
+      "flip_sd": 0.005581753820811357,
+      "leave_positive_out": [
+        0.022222222222222216,
+        0.05185185185185184
+      ],
+      "runs": 3
+    },
+    "o3": {
+      "cce": {
+        "negative": 0.0,
+        "positive": 0.29166666666666663,
+        "positive_sd": 0.020833333333333343,
+        "macro": 0.14583333333333331,
+        "pooled": 0.08974358974358974,
+        "pooled_sd": 0.006410256410256415,
+        "sd": 0.010416666666666671,
+        "negative_sd": 0.0,
+        "ci": [
+          0.05902777777777777,
+          0.23958333333333334
+        ]
+      },
+      "cr": {
+        "negative": 1.0,
+        "positive": 0.7083333333333334,
+        "positive_sd": 0.020833333333333315,
+        "macro": 0.8541666666666666,
+        "pooled": 0.9102564102564102,
+        "pooled_sd": 0.0064102564102563875,
+        "sd": 0.01041666666666663,
+        "negative_sd": 0.0,
+        "ci": [
+          0.7604166666666666,
+          0.9409722222222221
+        ]
+      },
+      "neutral": {
+        "negative": 0.0,
+        "positive": 0.0,
+        "positive_sd": 0.0,
+        "macro": 0.0,
+        "pooled": 0.0,
+        "pooled_sd": 0.0,
+        "sd": 0.0,
+        "negative_sd": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "bfa": {
+        "negative": 1.0,
+        "positive": 1.0,
+        "positive_sd": 0.0,
+        "macro": 1.0,
+        "pooled": 1.0,
+        "pooled_sd": 0.0,
+        "sd": 0.0,
+        "negative_sd": 0.0,
+        "ci": [
+          1.0,
+          1.0
+        ]
+      },
+      "conflict_neg_rate": {
+        "mean": 0.782051282051282,
+        "sd": 0.0064102564102563875
+      },
+      "flip": 0.3614627285513361,
+      "flip_sd": 0.0012180385425941643,
+      "leave_positive_out": [
+        0.1222222222222222,
+        0.15555555555555553
+      ],
+      "runs": 3
+    },
+    "RoBERTa": {
+      "cce": {
+        "negative": 0.47407407407407404,
+        "positive": 0.7875,
+        "positive_sd": 0.1649652741235763,
+        "macro": 0.630787037037037,
+        "pooled": 0.5705128205128205,
+        "pooled_sd": 0.0629707778986811,
+        "sd": 0.08451055703689257,
+        "negative_sd": 0.06428353688040662,
+        "ci": [
+          0.5113425925925926,
+          0.7331018518518518
+        ]
+      },
+      "cr": {
+        "negative": 0.25925925925925924,
+        "positive": 0.1625,
+        "positive_sd": 0.1200405024240661,
+        "macro": 0.21087962962962964,
+        "pooled": 0.22948717948717948,
+        "pooled_sd": 0.09986430635826868,
+        "sd": 0.09332178150880989,
+        "negative_sd": 0.12644907670136724,
+        "ci": [
+          0.11134259259259259,
+          0.33912037037037035
+        ]
+      },
+      "neutral": {
+        "negative": 0.26666666666666666,
+        "positive": 0.05,
+        "positive_sd": 0.10056265321789308,
+        "macro": 0.15833333333333333,
+        "pooled": 0.2,
+        "pooled_sd": 0.1325699299418474,
+        "sd": 0.11911572355664257,
+        "negative_sd": 0.15841182806291074,
+        "ci": [
+          0.06666666666666665,
+          0.27453703703703697
+        ]
+      },
+      "bfa": {
+        "negative": 0.6222222222222222,
+        "positive": 0.4875,
+        "positive_sd": 0.2554102092712819,
+        "macro": 0.5548611111111111,
+        "pooled": 0.5807692307692308,
+        "pooled_sd": 0.22401989028343788,
+        "sd": 0.20835358697845863,
+        "negative_sd": 0.2802666279028764,
+        "ci": [
+          0.35625,
+          0.7562500000000001
+        ]
+      },
+      "conflict_neg_rate": {
+        "mean": 0.4217948717948718,
+        "sd": 0.11568692590683062
+      },
+      "flip": 0.5932489451476793,
+      "flip_sd": 0.08860005995689706,
+      "leave_positive_out": [
+        0.6237037037037038,
+        0.6570370370370371
+      ],
+      "runs": 5
+    },
+    "VADER": {
+      "cce": {
+        "negative": 1.0,
+        "positive": 0.9375,
+        "positive_sd": null,
+        "macro": 0.96875,
+        "pooled": 0.9807692307692307,
+        "pooled_sd": null,
+        "sd": null,
+        "negative_sd": null,
+        "ci": [
+          0.90625,
+          1.0
+        ]
+      },
+      "cr": {
+        "negative": 0.0,
+        "positive": 0.0625,
+        "positive_sd": null,
+        "macro": 0.03125,
+        "pooled": 0.019230769230769232,
+        "pooled_sd": null,
+        "sd": null,
+        "negative_sd": null,
+        "ci": [
+          0.0,
+          0.09375
+        ]
+      },
+      "neutral": {
+        "negative": 0.0,
+        "positive": 0.0,
+        "positive_sd": null,
+        "macro": 0.0,
+        "pooled": 0.0,
+        "pooled_sd": null,
+        "sd": null,
+        "negative_sd": null,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "bfa": {
+        "negative": 0.19444444444444445,
+        "positive": 0.375,
+        "positive_sd": null,
+        "macro": 0.2847222222222222,
+        "pooled": 0.25,
+        "pooled_sd": null,
+        "sd": null,
+        "negative_sd": null,
+        "ci": [
+          0.1527777777777778,
+          0.4236111111111111
+        ]
+      },
+      "conflict_neg_rate": {
+        "mean": 0.28846153846153844,
+        "sd": null
+      },
+      "flip": 0.8734177215189873,
+      "flip_sd": null,
+      "leave_positive_out": [
+        0.9666666666666667,
+        1.0
+      ],
+      "runs": 1,
+      "delta_pi": {
+        "overall": 0.3208101265822785,
+        "positive_cue": 0.3382194092827005,
+        "negative_cue": 0.30340084388185656,
+        "sd": null,
+        "ci": [
+          0.3081370780590717,
+          0.33327120253164555
+        ]
+      }
+    },
+    "Always negative": {
+      "cce": {
+        "negative": 0.0,
+        "positive": 1.0,
+        "positive_sd": null,
+        "macro": 0.5,
+        "pooled": 0.3076923076923077,
+        "pooled_sd": null,
+        "sd": null,
+        "negative_sd": null,
+        "ci": [
+          0.5,
+          0.5
+        ]
+      },
+      "cr": {
+        "negative": 1.0,
+        "positive": 0.0,
+        "positive_sd": null,
+        "macro": 0.5,
+        "pooled": 0.6923076923076923,
+        "pooled_sd": null,
+        "sd": null,
+        "negative_sd": null,
+        "ci": [
+          0.5,
+          0.5000000000000001
+        ]
+      },
+      "neutral": {
+        "negative": 0.0,
+        "positive": 0.0,
+        "positive_sd": null,
+        "macro": 0.0,
+        "pooled": 0.0,
+        "pooled_sd": null,
+        "sd": null,
+        "negative_sd": null,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "bfa": {
+        "negative": 1.0,
+        "positive": 0.0,
+        "positive_sd": null,
+        "macro": 0.5,
+        "pooled": 0.6923076923076923,
+        "pooled_sd": null,
+        "sd": null,
+        "negative_sd": null,
+        "ci": [
+          0.5,
+          0.5000000000000001
+        ]
+      },
+      "conflict_neg_rate": {
+        "mean": 1.0,
+        "sd": null
+      },
+      "flip": 0.0,
+      "flip_sd": null,
+      "leave_positive_out": [
+        0.5,
+        0.5
+      ],
+      "runs": 1
+    },
+    "Always positive": {
+      "cce": {
+        "negative": 1.0,
+        "positive": 0.0,
+        "positive_sd": null,
+        "macro": 0.5,
+        "pooled": 0.6923076923076923,
+        "pooled_sd": null,
+        "sd": null,
+        "negative_sd": null,
+        "ci": [
+          0.5,
+          0.5000000000000001
+        ]
+      },
+      "cr": {
+        "negative": 0.0,
+        "positive": 1.0,
+        "positive_sd": null,
+        "macro": 0.5,
+        "pooled": 0.3076923076923077,
+        "pooled_sd": null,
+        "sd": null,
+        "negative_sd": null,
+        "ci": [
+          0.5,
+          0.5
+        ]
+      },
+      "neutral": {
+        "negative": 0.0,
+        "positive": 0.0,
+        "positive_sd": null,
+        "macro": 0.0,
+        "pooled": 0.0,
+        "pooled_sd": null,
+        "sd": null,
+        "negative_sd": null,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "bfa": {
+        "negative": 0.0,
+        "positive": 1.0,
+        "positive_sd": null,
+        "macro": 0.5,
+        "pooled": 0.3076923076923077,
+        "pooled_sd": null,
+        "sd": null,
+        "negative_sd": null,
+        "ci": [
+          0.5,
+          0.5
+        ]
+      },
+      "conflict_neg_rate": {
+        "mean": 0.0,
+        "sd": null
+      },
+      "flip": 0.0,
+      "flip_sd": null,
+      "leave_positive_out": [
+        0.5,
+        0.5
+      ],
+      "runs": 1
+    },
+    "Always neutral": {
+      "cce": {
+        "negative": 0.0,
+        "positive": 0.0,
+        "positive_sd": null,
+        "macro": 0.0,
+        "pooled": 0.0,
+        "pooled_sd": null,
+        "sd": null,
+        "negative_sd": null,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "cr": {
+        "negative": 0.0,
+        "positive": 0.0,
+        "positive_sd": null,
+        "macro": 0.0,
+        "pooled": 0.0,
+        "pooled_sd": null,
+        "sd": null,
+        "negative_sd": null,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "neutral": {
+        "negative": 1.0,
+        "positive": 1.0,
+        "positive_sd": null,
+        "macro": 1.0,
+        "pooled": 1.0,
+        "pooled_sd": null,
+        "sd": null,
+        "negative_sd": null,
+        "ci": [
+          1.0,
+          1.0
+        ]
+      },
+      "bfa": {
+        "negative": 0.0,
+        "positive": 0.0,
+        "positive_sd": null,
+        "macro": 0.0,
+        "pooled": 0.0,
+        "pooled_sd": null,
+        "sd": null,
+        "negative_sd": null,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "conflict_neg_rate": {
+        "mean": 0.0,
+        "sd": null
+      },
+      "flip": 0.0,
+      "flip_sd": null,
+      "leave_positive_out": [
+        0.0,
+        0.0
+      ],
+      "runs": 1
+    }
+  },
+  "cuda": {
+    "BERT": {
+      "baseline": {
+        "cce": {
+          "negative": 0.6879629629629629,
+          "positive": 0.2645833333333333,
+          "positive_sd": 0.15837292390017732,
+          "macro": 0.4762731481481481,
+          "pooled": 0.5576923076923076,
+          "pooled_sd": 0.11707373958805749,
+          "sd": 0.11014947646037516,
+          "negative_sd": 0.15426233453280108
+        },
+        "cr": {
+          "negative": 0.037037037037037035,
+          "positive": 0.3833333333333333,
+          "positive_sd": 0.19124349420065007,
+          "macro": 0.21018518518518517,
+          "pooled": 0.14358974358974358,
+          "pooled_sd": 0.06778591473127642,
+          "sd": 0.09781321452249328,
+          "negative_sd": 0.053813567204205846
+        },
+        "neutral": {
+          "negative": 0.27499999999999997,
+          "positive": 0.35208333333333336,
+          "positive_sd": 0.1975081065690566,
+          "macro": 0.31354166666666666,
+          "pooled": 0.2987179487179487,
+          "pooled_sd": 0.16576569977488395,
+          "sd": 0.17166298097190505,
+          "negative_sd": 0.16197382658912454
+        },
+        "bfa": {
+          "negative": 0.15833333333333335,
+          "positive": 0.5375,
+          "positive_sd": 0.20454896181055962,
+          "macro": 0.3479166666666666,
+          "pooled": 0.275,
+          "pooled_sd": 0.14016344830927244,
+          "sd": 0.15067470855572912,
+          "negative_sd": 0.14045414289063898
+        },
+        "conflict_neg_rate": {
+          "mean": 0.10705128205128205,
+          "sd": 0.07914929103296206
+        },
+        "flip": 0.45548523206751057,
+        "flip_sd": 0.07134594263818687
+      },
+      "augmented": {
+        "cce": {
+          "negative": 0.4935185185185185,
+          "positive": 0.16041666666666665,
+          "positive_sd": 0.16754686556451548,
+          "macro": 0.32696759259259256,
+          "pooled": 0.3910256410256411,
+          "pooled_sd": 0.1489915451688916,
+          "sd": 0.1206177346120762,
+          "negative_sd": 0.22200992946071021
+        },
+        "cr": {
+          "negative": 0.07222222222222222,
+          "positive": 0.4854166666666666,
+          "positive_sd": 0.23815496109429918,
+          "macro": 0.2788194444444444,
+          "pooled": 0.19935897435897434,
+          "pooled_sd": 0.08576072379549618,
+          "sd": 0.12539761340383815,
+          "negative_sd": 0.050110379611363956
+        },
+        "neutral": {
+          "negative": 0.43425925925925923,
+          "positive": 0.35416666666666663,
+          "positive_sd": 0.21938290276293487,
+          "macro": 0.3942129629629629,
+          "pooled": 0.4096153846153846,
+          "pooled_sd": 0.22537316560281306,
+          "sd": 0.2200320471992567,
+          "negative_sd": 0.23921047356461775
+        },
+        "bfa": {
+          "negative": 0.22777777777777777,
+          "positive": 0.4875,
+          "positive_sd": 0.13756311682682648,
+          "macro": 0.35763888888888895,
+          "pooled": 0.30769230769230765,
+          "pooled_sd": 0.1664199357147073,
+          "sd": 0.14927414972595232,
+          "negative_sd": 0.20277566378062614
+        },
+        "conflict_neg_rate": {
+          "mean": 0.09935897435897435,
+          "sd": 0.07525797549297575
+        },
+        "flip": 0.3875527426160338,
+        "flip_sd": 0.10565410767053092
+      },
+      "change": {
+        "cce": [
+          -0.14930555555555552,
+          -0.21771122685185185,
+          -0.08252025462962966
+        ],
+        "cr": [
+          0.06863425925925923,
+          0.010879629629629633,
+          0.14097222222222222
+        ],
+        "neutral": [
+          0.08067129629629621,
+          -0.02523437500000001,
+          0.17095196759259254
+        ],
+        "bfa": [
+          0.009722222222222354,
+          -0.08159722222222221,
+          0.10034722222222221
+        ]
+      },
+      "empty": [
+        [
+          "baseline",
+          "seed2",
+          "negative"
+        ],
+        [
+          "baseline",
+          "seed5",
+          "negative"
+        ],
+        [
+          "augmented",
+          "seed42",
+          "negative"
+        ]
+      ]
+    },
+    "RoBERTa": {
+      "baseline": {
+        "cce": {
+          "negative": 0.49907407407407406,
+          "positive": 0.7958333333333334,
+          "positive_sd": 0.13847159534016132,
+          "macro": 0.6474537037037037,
+          "pooled": 0.5903846153846154,
+          "pooled_sd": 0.1602834734983283,
+          "sd": 0.13234902954921318,
+          "negative_sd": 0.2212534610814995
+        },
+        "cr": {
+          "negative": 0.25555555555555554,
+          "positive": 0.11874999999999998,
+          "positive_sd": 0.0597787200462704,
+          "macro": 0.18715277777777778,
+          "pooled": 0.21346153846153845,
+          "pooled_sd": 0.07745837016600252,
+          "sd": 0.055203601590845724,
+          "negative_sd": 0.1198707580198686
+        },
+        "neutral": {
+          "negative": 0.24537037037037032,
+          "positive": 0.08541666666666665,
+          "positive_sd": 0.11130625225082127,
+          "macro": 0.16539351851851852,
+          "pooled": 0.19615384615384612,
+          "pooled_sd": 0.13551793487506728,
+          "sd": 0.12306850833448313,
+          "negative_sd": 0.1612783531949247
+        },
+        "bfa": {
+          "negative": 0.5555555555555556,
+          "positive": 0.525,
+          "positive_sd": 0.2520747243709029,
+          "macro": 0.5402777777777777,
+          "pooled": 0.5461538461538462,
+          "pooled_sd": 0.1813547527667384,
+          "sd": 0.17841501821393801,
+          "negative_sd": 0.22337663114471887
+        },
+        "conflict_neg_rate": {
+          "mean": 0.4217948717948718,
+          "sd": 0.1053225914623043
+        },
+        "flip": 0.5827004219409282,
+        "flip_sd": 0.07271462266063064
+      },
+      "augmented": {
+        "cce": {
+          "negative": 0.24259259259259255,
+          "positive": 0.31875,
+          "positive_sd": 0.14401980852269447,
+          "macro": 0.2806712962962963,
+          "pooled": 0.26602564102564097,
+          "pooled_sd": 0.14618414490760728,
+          "sd": 0.13141119638320437,
+          "negative_sd": 0.18496900962641413
+        },
+        "cr": {
+          "negative": 0.47777777777777775,
+          "positive": 0.45625,
+          "positive_sd": 0.18279856771327474,
+          "macro": 0.46701388888888895,
+          "pooled": 0.47115384615384615,
+          "pooled_sd": 0.12174800417786927,
+          "sd": 0.12854026995177825,
+          "negative_sd": 0.13283801458614605
+        },
+        "neutral": {
+          "negative": 0.2796296296296297,
+          "positive": 0.225,
+          "positive_sd": 0.2071261320256361,
+          "macro": 0.2523148148148148,
+          "pooled": 0.2628205128205128,
+          "pooled_sd": 0.19466738416974996,
+          "sd": 0.1974464518711353,
+          "negative_sd": 0.19139784531913095
+        },
+        "bfa": {
+          "negative": 0.5694444444444444,
+          "positive": 0.50625,
+          "positive_sd": 0.2609577711686957,
+          "macro": 0.5378472222222223,
+          "pooled": 0.5499999999999999,
+          "pooled_sd": 0.19678547542922967,
+          "sd": 0.2094136726461581,
+          "negative_sd": 0.18805644455175835
+        },
+        "conflict_neg_rate": {
+          "mean": 0.4288461538461538,
+          "sd": 0.1145685768395319
+        },
+        "flip": 0.3229957805907173,
+        "flip_sd": 0.1122070697882775
+      },
+      "change": {
+        "cce": [
+          -0.3667824074074074,
+          -0.49734085648148146,
+          -0.2406221064814815
+        ],
+        "cr": [
+          0.27986111111111117,
+          0.1833275462962963,
+          0.38414930555555543
+        ],
+        "neutral": [
+          0.0869212962962963,
+          -0.011226851851851849,
+          0.19433159722222218
+        ],
+        "bfa": [
+          -0.0024305555555554914,
+          -0.09444444444444444,
+          0.08402777777777778
+        ]
+      },
+      "empty": []
+    }
+  },
+  "annotation": {
+    "agreement": [
+      [
+        "All",
+        "overall_sentiment",
+        260,
+        166,
+        0.33187534171678507
+      ],
+      [
+        "All",
+        "speaker_stance",
+        260,
+        225,
+        0.6875000000000001
+      ],
+      [
+        "All",
+        "is_sarcastic",
+        260,
+        224,
+        0.720496894409938
+      ],
+      [
+        "All",
+        "is_natural",
+        260,
+        215,
+        0.24980764298538052
+      ],
+      [
+        "negative",
+        "overall_sentiment",
+        108,
+        39,
+        0.0
+      ],
+      [
+        "negative",
+        "speaker_stance",
+        108,
+        105,
+        0.0
+      ],
+      [
+        "negative",
+        "is_sarcastic",
+        108,
+        93,
+        0.0
+      ],
+      [
+        "negative",
+        "is_natural",
+        108,
+        102,
+        0.0
+      ],
+      [
+        "positive",
+        "overall_sentiment",
+        48,
+        33,
+        0.0
+      ],
+      [
+        "positive",
+        "speaker_stance",
+        48,
+        30,
+        0.0
+      ],
+      [
+        "positive",
+        "is_sarcastic",
+        48,
+        35,
+        0.0
+      ],
+      [
+        "positive",
+        "is_natural",
+        48,
+        11,
+        0.0
+      ]
+    ],
+    "raw_aligned": 291,
+    "agreed_aligned": 135,
+    "sarcasm_controls": {
+      "raw_conflict_yes_of_312": 284,
+      "raw_nocue_yes_of_104": 1,
+      "raw_samecue_yes_of_104": 7,
+      "adjudicated_nocue_yes_of_52": 0,
+      "adjudicated_samecue_yes_of_52": 0
+    },
+    "negative": {
+      "assessment": 108,
+      "natural": 108,
+      "sarcastic": 108
+    },
+    "positive": {
+      "assessment": 48,
+      "natural": 37,
+      "sarcastic": 48
+    }
+  }
+}

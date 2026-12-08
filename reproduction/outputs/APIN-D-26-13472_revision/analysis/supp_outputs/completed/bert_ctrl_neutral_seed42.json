@@ -1,0 +1,8 @@
+{
+  "run": "bert_ctrl_neutral_seed42",
+  "also_used_for": null,
+  "seconds": 523.1,
+  "completed": "2026-12-05T19:30:52.097606+08:00",
+  "device": "mps",
+  "torch": "2.9.1"
+}

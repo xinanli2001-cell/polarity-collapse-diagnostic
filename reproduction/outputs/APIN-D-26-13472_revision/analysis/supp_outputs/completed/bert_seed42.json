@@ -1,0 +1,8 @@
+{
+  "run": "bert_seed42",
+  "also_used_for": "bert_baseline_seed42",
+  "seconds": 254.9,
+  "completed": "2026-12-05T16:30:44.096952+08:00",
+  "device": "mps",
+  "torch": "2.9.1"
+}

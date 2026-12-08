@@ -1,0 +1,110 @@
+{
+  "effects": {
+    "BERT": {
+      "macro_cce": {
+        "baseline": 0.4885416666666667,
+        "augmented": 0.3449074074074074,
+        "change": -0.14363425925925927,
+        "ci": [
+          -0.2021335593269198,
+          -0.08513495919159873
+        ],
+        "confidence_level": 0.95,
+        "wilcoxon_p": 0.001953125
+      },
+      "macro_cr": {
+        "baseline": 0.22858796296296297,
+        "augmented": 0.2894675925925926,
+        "change": 0.06087962962962962,
+        "ci": [
+          -0.019416969894129152,
+          0.1411762291533884
+        ],
+        "confidence_level": 0.95,
+        "wilcoxon_p": 0.193359375
+      },
+      "cond_macro_cce": {
+        "baseline": 0.3730779405779406,
+        "augmented": 0.16284992784992786,
+        "change": -0.21022801272801273,
+        "ci": [
+          -0.29089629520125876,
+          -0.1295597302547667
+        ],
+        "confidence_level": 0.95,
+        "wilcoxon_p": 0.001953125
+      },
+      "test_macro_f1": {
+        "baseline": 0.6687200000000001,
+        "augmented": 0.63181,
+        "change": -0.036909999999999984,
+        "ci": [
+          -0.06379959238974783,
+          -0.010020407610252129
+        ],
+        "confidence_level": 0.9,
+        "wilcoxon_p": 0.01953125
+      }
+    },
+    "RoBERTa": {
+      "macro_cce": {
+        "baseline": 0.6090277777777777,
+        "augmented": 0.2679398148148148,
+        "change": -0.34108796296296295,
+        "ci": [
+          -0.4486051827020484,
+          -0.2335707432238775
+        ],
+        "confidence_level": 0.95,
+        "wilcoxon_p": 0.001953125
+      },
+      "macro_cr": {
+        "baseline": 0.1978009259259259,
+        "augmented": 0.42766203703703703,
+        "change": 0.22986111111111115,
+        "ci": [
+          0.1419480943837078,
+          0.3177741278385145
+        ],
+        "confidence_level": 0.95,
+        "wilcoxon_p": 0.001953125
+      },
+      "cond_macro_cce": {
+        "baseline": 0.5180841412312974,
+        "augmented": 0.19088808657098041,
+        "change": -0.3271960546603171,
+        "ci": [
+          -0.46682253707944976,
+          -0.18756957224118445
+        ],
+        "confidence_level": 0.95,
+        "wilcoxon_p": 0.001953125
+      },
+      "test_macro_f1": {
+        "baseline": 0.61921,
+        "augmented": 0.6685500000000001,
+        "change": 0.049340000000000016,
+        "ci": [
+          0.011315787735182131,
+          0.0873642122648179
+        ],
+        "confidence_level": 0.9,
+        "wilcoxon_p": 0.037109375
+      }
+    }
+  },
+  "accuracy_holm_p": {
+    "BERT difference": 0.078125,
+    "RoBERTa difference": 0.111328125,
+    "BERT TOST": 0.39542762446060054,
+    "RoBERTa TOST": 0.4876558179791285
+  },
+  "archived_cue_family_holm_p": {
+    "BERT macro_cce": 0.01171875,
+    "BERT cond_macro_cce": 0.01171875,
+    "RoBERTa macro_cce": 0.01171875,
+    "RoBERTa macro_cr": 0.01171875,
+    "RoBERTa cond_macro_cce": 0.01171875,
+    "BERT macro_cr": 0.193359375
+  }
+}

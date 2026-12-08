@@ -1,0 +1,83 @@
+{
+  "extended": [
+    {
+      "run": "extended_seed42",
+      "flip": 0.23666666666666666,
+      "negative_fact_cce": 0.6266666666666667
+    },
+    {
+      "run": "extended_seed2024",
+      "flip": 0.28,
+      "negative_fact_cce": 0.7866666666666666
+    },
+    {
+      "run": "extended_seed123",
+      "flip": 0.31333333333333335,
+      "negative_fact_cce": 0.7733333333333333
+    },
+    {
+      "run": "extended_seed1",
+      "flip": 0.3233333333333333,
+      "negative_fact_cce": 0.8
+    },
+    {
+      "run": "extended_seed7",
+      "flip": 0.26,
+      "negative_fact_cce": 0.6933333333333334
+    }
+  ],
+  "roberta": [
+    {
+      "run": "roberta_seed123",
+      "flip": 0.44666666666666666,
+      "negative_fact_cce": 0.7066666666666667
+    },
+    {
+      "run": "roberta_seed2024",
+      "flip": 0.37666666666666665,
+      "negative_fact_cce": 0.56
+    },
+    {
+      "run": "roberta_seed7",
+      "flip": 0.30666666666666664,
+      "negative_fact_cce": 0.6666666666666666
+    },
+    {
+      "run": "roberta_seed42",
+      "flip": 0.45666666666666667,
+      "negative_fact_cce": 0.6666666666666666
+    },
+    {
+      "run": "roberta_seed1",
+      "flip": 0.36333333333333334,
+      "negative_fact_cce": 0.72
+    }
+  ],
+  "bert": [
+    {
+      "run": "bert_seed42",
+      "flip": 0.32,
+      "negative_fact_cce": 0.6666666666666666
+    },
+    {
+      "run": "bert_seed123",
+      "flip": 0.31666666666666665,
+      "negative_fact_cce": 0.7866666666666666
+    },
+    {
+      "run": "bert_seed1",
+      "flip": 0.33,
+      "negative_fact_cce": 0.7333333333333333
+    },
+    {
+      "run": "bert_seed2024",
+      "flip": 0.32666666666666666,
+      "negative_fact_cce": 0.8266666666666667
+    },
+    {
+      "run": "bert_seed7",
+      "flip": 0.3233333333333333,
+      "negative_fact_cce": 0.84
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "neutral_prefix_words": [
+    "Well",
+    "Honestly",
+    "Basically",
+    "Overall",
+    "Frankly",
+    "Look"
+  ],
+  "p_aug": 0.5,
+  "seeds_10": [
+    42,
+    1,
+    7,
+    2024,
+    123,
+    2,
+    3,
+    5,
+    10,
+    50
+  ],
+  "seen_cues": [
+    "Great",
+    "Amazing",
+    "Perfect",
+    "Terrible",
+    "Awful",
+    "Horrible"
+  ],
+  "unseen_cues": [
+    "Wonderful",
+    "Excellent",
+    "Fantastic",
+    "Dreadful",
+    "Pathetic",
+    "Useless"
+  ]
+}

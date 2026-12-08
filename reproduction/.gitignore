@@ -1,0 +1,5 @@
+# Upstream third-party text fetched for E5; never commit it.
+filatova/
+sarcasm-cue-reliance/data/filatova_sarcasm.csv
+outputs/APIN-D-26-13472_revision/Fig*.pdf
+__pycache__/

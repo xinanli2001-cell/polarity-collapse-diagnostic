@@ -1,0 +1,6 @@
+2026-12-05 17:49:49.629888 Training paused on low battery. Waiting for AC. Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=25296995)	15%; discharging; 0:26 remaining present: true
+
+2026-12-05 19:05:24.299147 Training resumed on AC. Now drawing from 'AC Power'
+ -InternalBattery-0 (id=25296995)	5%; AC attached; not charging present: true
+

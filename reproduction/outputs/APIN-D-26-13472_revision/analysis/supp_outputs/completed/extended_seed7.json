@@ -1,0 +1,8 @@
+{
+  "run": "extended_seed7",
+  "also_used_for": null,
+  "seconds": 379.3,
+  "completed": "2026-12-05T17:12:44.606600+08:00",
+  "device": "mps",
+  "torch": "2.9.1"
+}

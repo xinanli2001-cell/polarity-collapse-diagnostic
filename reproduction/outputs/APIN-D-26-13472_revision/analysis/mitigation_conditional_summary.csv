@@ -1,0 +1,7 @@
+platform,architecture,reference,comparable_seeds,excluded_seeds,ref_cond_mcce,cca_cond_mcce,delta,seeds_reduced,ref_cond_mcr,cca_cond_mcr
+CUDA,BERT,baseline,7/10,42 2 5,0.424,0.231,-0.193,7,0.328,0.506
+CUDA,RoBERTa,baseline,10/10,-,0.564,0.183,-0.381,10,0.350,0.752
+MPS_3cond,BERT,baseline,7/10,42 2 3,0.426,0.234,-0.192,7,0.401,0.565
+MPS_3cond,BERT,neutral,7/10,42 2 3,0.361,0.234,-0.128,7,0.426,0.565
+MPS_3cond,RoBERTa,baseline,10/10,-,0.556,0.214,-0.342,10,0.374,0.723
+MPS_3cond,RoBERTa,neutral,10/10,-,0.552,0.214,-0.338,10,0.382,0.723

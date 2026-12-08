@@ -1,0 +1,8 @@
+{
+  "run": "roberta_baseline_seed2",
+  "also_used_for": null,
+  "seconds": 332.6,
+  "completed": "2026-12-05T23:32:05.819244+08:00",
+  "device": "mps",
+  "torch": "2.9.1"
+}

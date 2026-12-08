@@ -1,0 +1,260 @@
+Complete groups: E1 [] E3 [] E2 local partial
+E4 complete groups ['vader']
+E5 complete groups {'sarcasm': ['vader'], 'mixed': ['vader']}
+partial 3 complete prediction sets including VADER, 73 pending
+Complete groups: E1 [] E3 [] E2 local partial
+E4 complete groups ['vader']
+E5 complete groups {'sarcasm': ['vader'], 'mixed': ['vader']}
+partial 5 complete prediction sets including VADER, 71 pending
+Complete groups: E1 [] E3 [] E2 local partial
+E4 complete groups ['vader']
+E5 complete groups {'sarcasm': ['vader'], 'mixed': ['vader']}
+partial 7 complete prediction sets including VADER, 69 pending
+Complete groups: E1 [] E3 [] E2 local partial
+E4 complete groups ['vader']
+E5 complete groups {'sarcasm': ['vader'], 'mixed': ['vader']}
+partial 9 complete prediction sets including VADER, 67 pending
+Complete groups: E1 ['bert'] E3 [] E2 local partial
+E4 complete groups ['vader', 'bert']
+E5 complete groups {'sarcasm': ['vader', 'bert'], 'mixed': ['vader', 'bert']}
+partial 11 complete prediction sets including VADER, 65 pending
+Complete groups: E1 ['bert'] E3 [] E2 local partial
+E4 complete groups ['vader', 'bert']
+E5 complete groups {'sarcasm': ['vader', 'bert'], 'mixed': ['vader', 'bert']}
+partial 12 complete prediction sets including VADER, 64 pending
+Complete groups: E1 ['bert'] E3 [] E2 local partial
+E4 complete groups ['vader', 'bert']
+E5 complete groups {'sarcasm': ['vader', 'bert'], 'mixed': ['vader', 'bert']}
+partial 13 complete prediction sets including VADER, 63 pending
+Complete groups: E1 ['bert'] E3 [] E2 local partial
+E4 complete groups ['vader', 'bert']
+E5 complete groups {'sarcasm': ['vader', 'bert'], 'mixed': ['vader', 'bert']}
+partial 14 complete prediction sets including VADER, 62 pending
+Complete groups: E1 ['bert'] E3 [] E2 local partial
+E4 complete groups ['vader', 'bert']
+E5 complete groups {'sarcasm': ['vader', 'bert'], 'mixed': ['vader', 'bert']}
+partial 15 complete prediction sets including VADER, 61 pending
+Complete groups: E1 ['bert', 'extended'] E3 [] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended'], 'mixed': ['vader', 'bert', 'extended']}
+partial 16 complete prediction sets including VADER, 60 pending
+Complete groups: E1 ['bert', 'extended'] E3 [] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended'], 'mixed': ['vader', 'bert', 'extended']}
+partial 18 complete prediction sets including VADER, 58 pending
+Complete groups: E1 ['bert', 'extended'] E3 [] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended'], 'mixed': ['vader', 'bert', 'extended']}
+partial 20 complete prediction sets including VADER, 56 pending
+Complete groups: E1 ['bert', 'extended'] E3 [] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended'], 'mixed': ['vader', 'bert', 'extended']}
+partial 22 complete prediction sets including VADER, 54 pending
+Complete groups: E1 ['bert', 'extended'] E3 [] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended'], 'mixed': ['vader', 'bert', 'extended']}
+partial 24 complete prediction sets including VADER, 52 pending
+Complete groups: E1 ['bert', 'extended', 'roberta'] E3 [] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended', 'roberta']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended', 'roberta'], 'mixed': ['vader', 'bert', 'extended', 'roberta']}
+partial 26 complete prediction sets including VADER, 50 pending
+Complete groups: E1 ['bert', 'extended', 'roberta'] E3 [] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended', 'roberta']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended', 'roberta'], 'mixed': ['vader', 'bert', 'extended', 'roberta']}
+partial 27 complete prediction sets including VADER, 49 pending
+Complete groups: E1 ['bert', 'extended', 'roberta'] E3 [] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended', 'roberta']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended', 'roberta'], 'mixed': ['vader', 'bert', 'extended', 'roberta']}
+partial 28 complete prediction sets including VADER, 48 pending
+Complete groups: E1 ['bert', 'extended', 'roberta'] E3 [] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended', 'roberta']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended', 'roberta'], 'mixed': ['vader', 'bert', 'extended', 'roberta']}
+partial 29 complete prediction sets including VADER, 47 pending
+Complete groups: E1 ['bert', 'extended', 'roberta'] E3 [] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended', 'roberta']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended', 'roberta'], 'mixed': ['vader', 'bert', 'extended', 'roberta']}
+partial 30 complete prediction sets including VADER, 46 pending
+Complete groups: E1 ['bert', 'extended', 'roberta'] E3 [] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended', 'roberta']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended', 'roberta'], 'mixed': ['vader', 'bert', 'extended', 'roberta']}
+partial 31 complete prediction sets including VADER, 45 pending
+Complete groups: E1 ['bert', 'extended', 'roberta'] E3 [] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended', 'roberta']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended', 'roberta'], 'mixed': ['vader', 'bert', 'extended', 'roberta']}
+partial 32 complete prediction sets including VADER, 44 pending
+Complete groups: E1 ['bert', 'extended', 'roberta'] E3 [] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended', 'roberta']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended', 'roberta'], 'mixed': ['vader', 'bert', 'extended', 'roberta']}
+partial 33 complete prediction sets including VADER, 43 pending
+Complete groups: E1 ['bert', 'extended', 'roberta'] E3 [] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended', 'roberta']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended', 'roberta'], 'mixed': ['vader', 'bert', 'extended', 'roberta']}
+partial 34 complete prediction sets including VADER, 42 pending
+Complete groups: E1 ['bert', 'extended', 'roberta'] E3 [] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended', 'roberta']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended', 'roberta'], 'mixed': ['vader', 'bert', 'extended', 'roberta']}
+partial 35 complete prediction sets including VADER, 41 pending
+Complete groups: E1 ['bert', 'extended', 'roberta'] E3 [] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended', 'roberta']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended', 'roberta'], 'mixed': ['vader', 'bert', 'extended', 'roberta']}
+partial 36 complete prediction sets including VADER, 40 pending
+Complete groups: E1 ['bert', 'extended', 'roberta'] E3 [] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended', 'roberta']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended', 'roberta'], 'mixed': ['vader', 'bert', 'extended', 'roberta']}
+partial 37 complete prediction sets including VADER, 39 pending
+Complete groups: E1 ['bert', 'extended', 'roberta'] E3 [] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended', 'roberta']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended', 'roberta'], 'mixed': ['vader', 'bert', 'extended', 'roberta']}
+partial 38 complete prediction sets including VADER, 38 pending
+Complete groups: E1 ['bert', 'extended', 'roberta'] E3 [] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended', 'roberta']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended', 'roberta'], 'mixed': ['vader', 'bert', 'extended', 'roberta']}
+partial 39 complete prediction sets including VADER, 37 pending
+Complete groups: E1 ['bert', 'extended', 'roberta'] E3 [] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended', 'roberta']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended', 'roberta'], 'mixed': ['vader', 'bert', 'extended', 'roberta']}
+partial 40 complete prediction sets including VADER, 36 pending
+Complete groups: E1 ['bert', 'extended', 'roberta'] E3 [] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended', 'roberta']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended', 'roberta'], 'mixed': ['vader', 'bert', 'extended', 'roberta']}
+partial 41 complete prediction sets including VADER, 35 pending
+Complete groups: E1 ['bert', 'extended', 'roberta'] E3 [] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended', 'roberta']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended', 'roberta'], 'mixed': ['vader', 'bert', 'extended', 'roberta']}
+partial 42 complete prediction sets including VADER, 34 pending
+Complete groups: E1 ['bert', 'extended', 'roberta'] E3 [] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended', 'roberta']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended', 'roberta'], 'mixed': ['vader', 'bert', 'extended', 'roberta']}
+partial 43 complete prediction sets including VADER, 33 pending
+Complete groups: E1 ['bert', 'extended', 'roberta'] E3 [] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended', 'roberta']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended', 'roberta'], 'mixed': ['vader', 'bert', 'extended', 'roberta']}
+partial 44 complete prediction sets including VADER, 32 pending
+Complete groups: E1 ['bert', 'extended', 'roberta'] E3 [] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended', 'roberta']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended', 'roberta'], 'mixed': ['vader', 'bert', 'extended', 'roberta']}
+partial 45 complete prediction sets including VADER, 31 pending
+Complete groups: E1 ['bert', 'extended', 'roberta'] E3 [] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended', 'roberta']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended', 'roberta'], 'mixed': ['vader', 'bert', 'extended', 'roberta']}
+partial 46 complete prediction sets including VADER, 30 pending
+Complete groups: E1 ['bert', 'extended', 'roberta'] E3 [] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended', 'roberta']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended', 'roberta'], 'mixed': ['vader', 'bert', 'extended', 'roberta']}
+partial 47 complete prediction sets including VADER, 29 pending
+Complete groups: E1 ['bert', 'extended', 'roberta'] E3 [] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended', 'roberta']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended', 'roberta'], 'mixed': ['vader', 'bert', 'extended', 'roberta']}
+partial 48 complete prediction sets including VADER, 28 pending
+Complete groups: E1 ['bert', 'extended', 'roberta'] E3 ['bert_baseline'] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended', 'roberta', 'bert_baseline']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended', 'roberta'], 'mixed': ['vader', 'bert', 'extended', 'roberta']}
+partial 49 complete prediction sets including VADER, 27 pending
+Complete groups: E1 ['bert', 'extended', 'roberta'] E3 ['bert_baseline', 'bert_cca_sentiment'] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended', 'roberta', 'bert_baseline', 'bert_cca_sentiment']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended', 'roberta'], 'mixed': ['vader', 'bert', 'extended', 'roberta']}
+partial 50 complete prediction sets including VADER, 26 pending
+Complete groups: E1 ['bert', 'extended', 'roberta'] E3 ['bert_baseline', 'bert_cca_sentiment', 'bert_ctrl_neutral'] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended', 'roberta', 'bert_baseline', 'bert_cca_sentiment', 'bert_ctrl_neutral']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended', 'roberta'], 'mixed': ['vader', 'bert', 'extended', 'roberta']}
+partial 51 complete prediction sets including VADER, 25 pending
+Complete groups: E1 ['bert', 'extended', 'roberta'] E3 ['bert_baseline', 'bert_cca_sentiment', 'bert_ctrl_neutral'] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended', 'roberta', 'bert_baseline', 'bert_cca_sentiment', 'bert_ctrl_neutral']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended', 'roberta'], 'mixed': ['vader', 'bert', 'extended', 'roberta']}
+partial 52 complete prediction sets including VADER, 24 pending
+Complete groups: E1 ['bert', 'extended', 'roberta'] E3 ['bert_baseline', 'bert_cca_sentiment', 'bert_ctrl_neutral'] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended', 'roberta', 'bert_baseline', 'bert_cca_sentiment', 'bert_ctrl_neutral']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended', 'roberta'], 'mixed': ['vader', 'bert', 'extended', 'roberta']}
+partial 53 complete prediction sets including VADER, 23 pending
+Complete groups: E1 ['bert', 'extended', 'roberta'] E3 ['bert_baseline', 'bert_cca_sentiment', 'bert_ctrl_neutral'] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended', 'roberta', 'bert_baseline', 'bert_cca_sentiment', 'bert_ctrl_neutral']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended', 'roberta'], 'mixed': ['vader', 'bert', 'extended', 'roberta']}
+partial 54 complete prediction sets including VADER, 22 pending
+Complete groups: E1 ['bert', 'extended', 'roberta'] E3 ['bert_baseline', 'bert_cca_sentiment', 'bert_ctrl_neutral'] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended', 'roberta', 'bert_baseline', 'bert_cca_sentiment', 'bert_ctrl_neutral']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended', 'roberta'], 'mixed': ['vader', 'bert', 'extended', 'roberta']}
+partial 55 complete prediction sets including VADER, 21 pending
+Complete groups: E1 ['bert', 'extended', 'roberta'] E3 ['bert_baseline', 'bert_cca_sentiment', 'bert_ctrl_neutral'] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended', 'roberta', 'bert_baseline', 'bert_cca_sentiment', 'bert_ctrl_neutral']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended', 'roberta'], 'mixed': ['vader', 'bert', 'extended', 'roberta']}
+partial 56 complete prediction sets including VADER, 20 pending
+Complete groups: E1 ['bert', 'extended', 'roberta'] E3 ['bert_baseline', 'bert_cca_sentiment', 'bert_ctrl_neutral'] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended', 'roberta', 'bert_baseline', 'bert_cca_sentiment', 'bert_ctrl_neutral']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended', 'roberta'], 'mixed': ['vader', 'bert', 'extended', 'roberta']}
+partial 57 complete prediction sets including VADER, 19 pending
+Complete groups: E1 ['bert', 'extended', 'roberta'] E3 ['bert_baseline', 'bert_cca_sentiment', 'bert_ctrl_neutral'] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended', 'roberta', 'bert_baseline', 'bert_cca_sentiment', 'bert_ctrl_neutral']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended', 'roberta'], 'mixed': ['vader', 'bert', 'extended', 'roberta']}
+partial 58 complete prediction sets including VADER, 18 pending
+Complete groups: E1 ['bert', 'extended', 'roberta'] E3 ['bert_baseline', 'bert_cca_sentiment', 'bert_ctrl_neutral'] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended', 'roberta', 'bert_baseline', 'bert_cca_sentiment', 'bert_ctrl_neutral']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended', 'roberta'], 'mixed': ['vader', 'bert', 'extended', 'roberta']}
+partial 59 complete prediction sets including VADER, 17 pending
+Complete groups: E1 ['bert', 'extended', 'roberta'] E3 ['bert_baseline', 'bert_cca_sentiment', 'bert_ctrl_neutral'] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended', 'roberta', 'bert_baseline', 'bert_cca_sentiment', 'bert_ctrl_neutral']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended', 'roberta'], 'mixed': ['vader', 'bert', 'extended', 'roberta']}
+partial 60 complete prediction sets including VADER, 16 pending
+Complete groups: E1 ['bert', 'extended', 'roberta'] E3 ['bert_baseline', 'bert_cca_sentiment', 'bert_ctrl_neutral'] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended', 'roberta', 'bert_baseline', 'bert_cca_sentiment', 'bert_ctrl_neutral']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended', 'roberta'], 'mixed': ['vader', 'bert', 'extended', 'roberta']}
+partial 61 complete prediction sets including VADER, 15 pending
+Complete groups: E1 ['bert', 'extended', 'roberta'] E3 ['bert_baseline', 'bert_cca_sentiment', 'bert_ctrl_neutral'] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended', 'roberta', 'bert_baseline', 'bert_cca_sentiment', 'bert_ctrl_neutral']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended', 'roberta'], 'mixed': ['vader', 'bert', 'extended', 'roberta']}
+partial 62 complete prediction sets including VADER, 14 pending
+Complete groups: E1 ['bert', 'extended', 'roberta'] E3 ['bert_baseline', 'bert_cca_sentiment', 'bert_ctrl_neutral'] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended', 'roberta', 'bert_baseline', 'bert_cca_sentiment', 'bert_ctrl_neutral']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended', 'roberta'], 'mixed': ['vader', 'bert', 'extended', 'roberta']}
+partial 63 complete prediction sets including VADER, 13 pending
+Complete groups: E1 ['bert', 'extended', 'roberta'] E3 ['bert_baseline', 'bert_cca_sentiment', 'bert_ctrl_neutral'] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended', 'roberta', 'bert_baseline', 'bert_cca_sentiment', 'bert_ctrl_neutral']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended', 'roberta'], 'mixed': ['vader', 'bert', 'extended', 'roberta']}
+partial 64 complete prediction sets including VADER, 12 pending
+Complete groups: E1 ['bert', 'extended', 'roberta'] E3 ['bert_baseline', 'bert_cca_sentiment', 'bert_ctrl_neutral'] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended', 'roberta', 'bert_baseline', 'bert_cca_sentiment', 'bert_ctrl_neutral']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended', 'roberta'], 'mixed': ['vader', 'bert', 'extended', 'roberta']}
+partial 65 complete prediction sets including VADER, 11 pending
+Complete groups: E1 ['bert', 'extended', 'roberta'] E3 ['bert_baseline', 'bert_cca_sentiment', 'bert_ctrl_neutral'] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended', 'roberta', 'bert_baseline', 'bert_cca_sentiment', 'bert_ctrl_neutral']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended', 'roberta'], 'mixed': ['vader', 'bert', 'extended', 'roberta']}
+partial 66 complete prediction sets including VADER, 10 pending
+Complete groups: E1 ['bert', 'extended', 'roberta'] E3 ['bert_baseline', 'bert_cca_sentiment', 'bert_ctrl_neutral'] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended', 'roberta', 'bert_baseline', 'bert_cca_sentiment', 'bert_ctrl_neutral']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended', 'roberta'], 'mixed': ['vader', 'bert', 'extended', 'roberta']}
+partial 67 complete prediction sets including VADER, 9 pending
+Complete groups: E1 ['bert', 'extended', 'roberta'] E3 ['bert_baseline', 'bert_cca_sentiment', 'bert_ctrl_neutral'] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended', 'roberta', 'bert_baseline', 'bert_cca_sentiment', 'bert_ctrl_neutral']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended', 'roberta'], 'mixed': ['vader', 'bert', 'extended', 'roberta']}
+partial 68 complete prediction sets including VADER, 8 pending
+Complete groups: E1 ['bert', 'extended', 'roberta'] E3 ['bert_baseline', 'bert_cca_sentiment', 'bert_ctrl_neutral'] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended', 'roberta', 'bert_baseline', 'bert_cca_sentiment', 'bert_ctrl_neutral']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended', 'roberta'], 'mixed': ['vader', 'bert', 'extended', 'roberta']}
+partial 69 complete prediction sets including VADER, 7 pending
+Complete groups: E1 ['bert', 'extended', 'roberta'] E3 ['bert_baseline', 'bert_cca_sentiment', 'bert_ctrl_neutral'] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended', 'roberta', 'bert_baseline', 'bert_cca_sentiment', 'bert_ctrl_neutral']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended', 'roberta'], 'mixed': ['vader', 'bert', 'extended', 'roberta']}
+partial 70 complete prediction sets including VADER, 6 pending
+Complete groups: E1 ['bert', 'extended', 'roberta'] E3 ['bert_baseline', 'bert_cca_sentiment', 'bert_ctrl_neutral'] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended', 'roberta', 'bert_baseline', 'bert_cca_sentiment', 'bert_ctrl_neutral']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended', 'roberta'], 'mixed': ['vader', 'bert', 'extended', 'roberta']}
+partial 71 complete prediction sets including VADER, 5 pending
+Complete groups: E1 ['bert', 'extended', 'roberta'] E3 ['bert_baseline', 'bert_cca_sentiment', 'bert_ctrl_neutral'] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended', 'roberta', 'bert_baseline', 'bert_cca_sentiment', 'bert_ctrl_neutral']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended', 'roberta'], 'mixed': ['vader', 'bert', 'extended', 'roberta']}
+partial 72 complete prediction sets including VADER, 4 pending
+Complete groups: E1 ['bert', 'extended', 'roberta'] E3 ['bert_baseline', 'bert_cca_sentiment', 'bert_ctrl_neutral'] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended', 'roberta', 'bert_baseline', 'bert_cca_sentiment', 'bert_ctrl_neutral']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended', 'roberta'], 'mixed': ['vader', 'bert', 'extended', 'roberta']}
+partial 73 complete prediction sets including VADER, 3 pending
+Complete groups: E1 ['bert', 'extended', 'roberta'] E3 ['bert_baseline', 'bert_cca_sentiment', 'bert_ctrl_neutral', 'roberta_baseline'] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended', 'roberta', 'bert_baseline', 'bert_cca_sentiment', 'bert_ctrl_neutral', 'roberta_baseline']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended', 'roberta'], 'mixed': ['vader', 'bert', 'extended', 'roberta']}
+partial 74 complete prediction sets including VADER, 2 pending
+Complete groups: E1 ['bert', 'extended', 'roberta'] E3 ['bert_baseline', 'bert_cca_sentiment', 'bert_ctrl_neutral', 'roberta_baseline', 'roberta_cca_sentiment'] E2 local partial
+E4 complete groups ['vader', 'bert', 'extended', 'roberta', 'bert_baseline', 'bert_cca_sentiment', 'bert_ctrl_neutral', 'roberta_baseline', 'roberta_cca_sentiment']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended', 'roberta'], 'mixed': ['vader', 'bert', 'extended', 'roberta']}
+partial 75 complete prediction sets including VADER, 1 pending
+Complete groups: E1 ['bert', 'extended', 'roberta'] E3 ['bert_baseline', 'bert_cca_sentiment', 'bert_ctrl_neutral', 'roberta_baseline', 'roberta_cca_sentiment', 'roberta_ctrl_neutral'] E2 local complete
+E4 complete groups ['vader', 'bert', 'extended', 'roberta', 'bert_baseline', 'bert_cca_sentiment', 'bert_ctrl_neutral', 'roberta_baseline', 'roberta_cca_sentiment', 'roberta_ctrl_neutral']
+E5 complete groups {'sarcasm': ['vader', 'bert', 'extended', 'roberta'], 'mixed': ['vader', 'bert', 'extended', 'roberta']}
+local_predictions_complete_api_deferred 76 complete prediction sets including VADER, 0 pending

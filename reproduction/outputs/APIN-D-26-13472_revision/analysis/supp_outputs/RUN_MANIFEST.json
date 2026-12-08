@@ -1,0 +1,709 @@
+{
+  "updated_utc": "2026-12-06T06:32:36.589416+00:00",
+  "status": "local_predictions_complete_api_deferred",
+  "unique_fits_completed": 65,
+  "unique_fits_planned": 65,
+  "validated_prediction_csvs": 744,
+  "reuse": "The first five BERT and RoBERTa baselines serve both E1 and E3. These ten aliases are not independent replications.",
+  "training_runs": [
+    {
+      "run": "bert_baseline_seed10",
+      "also_used_for": null,
+      "seconds": 433.1,
+      "completed": "2026-12-05T21:35:14.472881+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "bert_baseline_seed2",
+      "also_used_for": null,
+      "seconds": 417.8,
+      "completed": "2026-12-05T20:36:48.988243+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "bert_baseline_seed3",
+      "also_used_for": null,
+      "seconds": 375.4,
+      "completed": "2026-12-05T20:56:27.070968+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "bert_baseline_seed5",
+      "also_used_for": null,
+      "seconds": 366.0,
+      "completed": "2026-12-05T21:14:58.293776+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "bert_baseline_seed50",
+      "also_used_for": null,
+      "seconds": 423.0,
+      "completed": "2026-12-05T21:54:42.553984+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "bert_cca_sentiment_seed1",
+      "also_used_for": null,
+      "seconds": 513.4,
+      "completed": "2026-12-05T19:39:25.550517+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "bert_cca_sentiment_seed10",
+      "also_used_for": null,
+      "seconds": 350.9,
+      "completed": "2026-12-05T21:41:05.411680+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "bert_cca_sentiment_seed123",
+      "also_used_for": null,
+      "seconds": 446.6,
+      "completed": "2026-12-05T20:22:32.589654+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "bert_cca_sentiment_seed2",
+      "also_used_for": null,
+      "seconds": 390.5,
+      "completed": "2026-12-05T20:43:19.490729+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "bert_cca_sentiment_seed2024",
+      "also_used_for": null,
+      "seconds": 393.5,
+      "completed": "2026-12-05T20:08:30.877256+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "bert_cca_sentiment_seed3",
+      "also_used_for": null,
+      "seconds": 375.9,
+      "completed": "2026-12-05T21:02:45.213334+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "bert_cca_sentiment_seed42",
+      "also_used_for": null,
+      "seconds": 449.5,
+      "completed": "2026-12-05T19:22:09.031572+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "bert_cca_sentiment_seed5",
+      "also_used_for": null,
+      "seconds": 343.6,
+      "completed": "2026-12-05T21:20:41.945653+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "bert_cca_sentiment_seed50",
+      "also_used_for": null,
+      "seconds": 423.3,
+      "completed": "2026-12-05T22:01:45.778770+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "bert_cca_sentiment_seed7",
+      "also_used_for": null,
+      "seconds": 481.7,
+      "completed": "2026-12-05T19:55:14.155703+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "bert_ctrl_neutral_seed1",
+      "also_used_for": null,
+      "seconds": 466.8,
+      "completed": "2026-12-05T19:47:12.402068+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "bert_ctrl_neutral_seed10",
+      "also_used_for": null,
+      "seconds": 394.1,
+      "completed": "2026-12-05T21:47:39.563257+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "bert_ctrl_neutral_seed123",
+      "also_used_for": null,
+      "seconds": 438.6,
+      "completed": "2026-12-05T20:29:51.212393+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "bert_ctrl_neutral_seed2",
+      "also_used_for": null,
+      "seconds": 412.2,
+      "completed": "2026-12-05T20:50:11.706817+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "bert_ctrl_neutral_seed2024",
+      "also_used_for": null,
+      "seconds": 395.1,
+      "completed": "2026-12-05T20:15:05.983612+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "bert_ctrl_neutral_seed3",
+      "also_used_for": null,
+      "seconds": 367.1,
+      "completed": "2026-12-05T21:08:52.296954+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "bert_ctrl_neutral_seed42",
+      "also_used_for": null,
+      "seconds": 523.1,
+      "completed": "2026-12-05T19:30:52.097606+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "bert_ctrl_neutral_seed5",
+      "also_used_for": null,
+      "seconds": 439.5,
+      "completed": "2026-12-05T21:28:01.412844+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "bert_ctrl_neutral_seed50",
+      "also_used_for": null,
+      "seconds": 412.2,
+      "completed": "2026-12-05T22:08:37.977417+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "bert_ctrl_neutral_seed7",
+      "also_used_for": null,
+      "seconds": 403.2,
+      "completed": "2026-12-05T20:01:57.380994+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "bert_seed1",
+      "also_used_for": "bert_baseline_seed1",
+      "seconds": 323.8,
+      "completed": "2026-12-05T16:36:07.939015+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "bert_seed123",
+      "also_used_for": "bert_baseline_seed123",
+      "seconds": 369.5,
+      "completed": "2026-12-05T16:54:05.514698+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "bert_seed2024",
+      "also_used_for": "bert_baseline_seed2024",
+      "seconds": 363.7,
+      "completed": "2026-12-05T16:47:56.053677+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "bert_seed42",
+      "also_used_for": "bert_baseline_seed42",
+      "seconds": 254.9,
+      "completed": "2026-12-05T16:30:44.096952+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "bert_seed7",
+      "also_used_for": "bert_baseline_seed7",
+      "seconds": 344.4,
+      "completed": "2026-12-05T16:41:52.317955+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "extended_seed1",
+      "also_used_for": null,
+      "seconds": 373.2,
+      "completed": "2026-12-05T17:06:25.327042+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "extended_seed123",
+      "also_used_for": null,
+      "seconds": 387.3,
+      "completed": "2026-12-05T17:25:35.770852+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "extended_seed2024",
+      "also_used_for": null,
+      "seconds": 383.8,
+      "completed": "2026-12-05T17:19:08.418037+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "extended_seed42",
+      "also_used_for": null,
+      "seconds": 366.6,
+      "completed": "2026-12-05T17:00:12.147554+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "extended_seed7",
+      "also_used_for": null,
+      "seconds": 379.3,
+      "completed": "2026-12-05T17:12:44.606600+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "roberta_baseline_seed10",
+      "also_used_for": null,
+      "seconds": 394.6,
+      "completed": "2026-12-06T00:26:43.757566+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "roberta_baseline_seed2",
+      "also_used_for": null,
+      "seconds": 332.6,
+      "completed": "2026-12-05T23:32:05.819244+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "roberta_baseline_seed3",
+      "also_used_for": null,
+      "seconds": 359.8,
+      "completed": "2026-12-05T23:49:49.076222+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "roberta_baseline_seed5",
+      "also_used_for": null,
+      "seconds": 362.5,
+      "completed": "2026-12-06T00:07:59.808430+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "roberta_baseline_seed50",
+      "also_used_for": null,
+      "seconds": 392.5,
+      "completed": "2026-12-06T00:46:23.568961+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "roberta_cca_sentiment_seed1",
+      "also_used_for": null,
+      "seconds": 405.7,
+      "completed": "2026-12-05T22:29:08.835775+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "roberta_cca_sentiment_seed10",
+      "also_used_for": null,
+      "seconds": 418.5,
+      "completed": "2026-12-06T00:33:42.303399+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "roberta_cca_sentiment_seed123",
+      "also_used_for": null,
+      "seconds": 361.7,
+      "completed": "2026-12-05T23:21:20.702163+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "roberta_cca_sentiment_seed2",
+      "also_used_for": null,
+      "seconds": 346.8,
+      "completed": "2026-12-05T23:37:52.670076+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "roberta_cca_sentiment_seed2024",
+      "also_used_for": null,
+      "seconds": 435.7,
+      "completed": "2026-12-05T23:08:50.303012+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "roberta_cca_sentiment_seed3",
+      "also_used_for": null,
+      "seconds": 362.1,
+      "completed": "2026-12-05T23:55:51.225139+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "roberta_cca_sentiment_seed42",
+      "also_used_for": null,
+      "seconds": 419.0,
+      "completed": "2026-12-05T22:15:36.926066+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "roberta_cca_sentiment_seed5",
+      "also_used_for": null,
+      "seconds": 368.5,
+      "completed": "2026-12-06T00:14:08.271562+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "roberta_cca_sentiment_seed50",
+      "also_used_for": null,
+      "seconds": 384.3,
+      "completed": "2026-12-06T00:52:47.742716+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "roberta_cca_sentiment_seed7",
+      "also_used_for": null,
+      "seconds": 756.0,
+      "completed": "2026-12-05T22:53:21.402895+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "roberta_ctrl_neutral_seed1",
+      "also_used_for": null,
+      "seconds": 696.5,
+      "completed": "2026-12-05T22:40:45.375050+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "roberta_ctrl_neutral_seed10",
+      "also_used_for": null,
+      "seconds": 368.7,
+      "completed": "2026-12-06T00:39:51.057701+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "roberta_ctrl_neutral_seed123",
+      "also_used_for": null,
+      "seconds": 312.6,
+      "completed": "2026-12-05T23:26:33.259433+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "roberta_ctrl_neutral_seed2",
+      "also_used_for": null,
+      "seconds": 356.6,
+      "completed": "2026-12-05T23:43:49.229762+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "roberta_ctrl_neutral_seed2024",
+      "also_used_for": null,
+      "seconds": 388.6,
+      "completed": "2026-12-05T23:15:18.906051+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "roberta_ctrl_neutral_seed3",
+      "also_used_for": null,
+      "seconds": 366.1,
+      "completed": "2026-12-06T00:01:57.285896+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "roberta_ctrl_neutral_seed42",
+      "also_used_for": null,
+      "seconds": 406.2,
+      "completed": "2026-12-05T22:22:23.169225+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "roberta_ctrl_neutral_seed5",
+      "also_used_for": null,
+      "seconds": 360.9,
+      "completed": "2026-12-06T00:20:09.154151+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "roberta_ctrl_neutral_seed50",
+      "also_used_for": null,
+      "seconds": 374.0,
+      "completed": "2026-12-06T00:59:01.748193+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "roberta_ctrl_neutral_seed7",
+      "also_used_for": null,
+      "seconds": 493.1,
+      "completed": "2026-12-05T23:01:34.553788+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "roberta_seed1",
+      "also_used_for": "roberta_baseline_seed1",
+      "seconds": 406.2,
+      "completed": "2026-12-05T17:39:03.518809+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "roberta_seed123",
+      "also_used_for": "roberta_baseline_seed123",
+      "seconds": 324.6,
+      "completed": "2026-12-05T19:14:39.536058+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "roberta_seed2024",
+      "also_used_for": "roberta_baseline_seed2024",
+      "seconds": 5032.2,
+      "completed": "2026-12-05T19:09:14.966420+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "roberta_seed42",
+      "also_used_for": "roberta_baseline_seed42",
+      "seconds": 399.1,
+      "completed": "2026-12-05T17:32:14.926390+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    },
+    {
+      "run": "roberta_seed7",
+      "also_used_for": "roberta_baseline_seed7",
+      "seconds": 379.1,
+      "completed": "2026-12-05T17:45:22.600550+08:00",
+      "device": "mps",
+      "torch": "2.9.1"
+    }
+  ],
+  "test_set": "123 aspect rows from 115 unique IDs. The file has 124 lines including the header.",
+  "source": "Training modules in verified_source match the local Git index byte for byte. Retrieved from xinanli2001-cell/nlp at e7caa0143e186209bb3aca4ddf2403c7382b6eb0.",
+  "semeval_xml": "Retrieved using the two DATASET_URLS in src/data/semeval_loader.py. CSV text preserved. Original XML conflict annotations checked before selection. For 47 laptop items the supplied CSV had already trimmed outer whitespace relative to XML. No other text differences.",
+  "base_model_snapshots": {
+    "bert-base-uncased": "86b5e0934494bd15c9632b12f734a8a67f723594",
+    "roberta-base": "e2da8e2f811d1448a5b465c236feacd80ffbac7b"
+  },
+  "environment": {
+    "python": "3.13.9",
+    "platform": "macOS-15.6-arm64-arm-64bit-Mach-O",
+    "device": "mps",
+    "packages": {
+      "torch": "2.9.1",
+      "transformers": "5.4.0",
+      "numpy": "2.4.0",
+      "scipy": "1.17.1",
+      "scikit-learn": "1.8.0",
+      "vaderSentiment": "3.3.2",
+      "spacy": "3.8.13"
+    }
+  },
+  "design": {
+    "primary_seeds": [
+      42,
+      1,
+      7,
+      2024,
+      123
+    ],
+    "paired_seeds": [
+      42,
+      1,
+      7,
+      2024,
+      123,
+      2,
+      3,
+      5,
+      10,
+      50
+    ],
+    "epochs": 5,
+    "batch": 16,
+    "max_len": 128,
+    "lr": 2e-05,
+    "class_weights": [
+      1,
+      13.7,
+      17
+    ],
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 20261204,
+    "sd_ddof": 1
+  },
+  "api": {
+    "status": "deferred",
+    "new_requests": 0,
+    "response.model": [],
+    "note": "No new responses. A requested model name or cache filename cannot establish the served checkpoint.",
+    "deferred_configurations": [
+      "gpt-4o-2024-11-20",
+      "gpt-4o-mini-2024-07-18",
+      "gpt-4.1-2025-04-14",
+      "gpt-5.5-2026-04-23 off",
+      "gpt-5.5-2026-04-23 default",
+      "o3-2025-04-16",
+      "deepseek-v4-flash off",
+      "deepseek-v4-flash default"
+    ]
+  },
+  "summaries": {
+    "e1_finetuned_delta_pi": "complete",
+    "e2_generalization_summary": "partial",
+    "e3_control_mitigation": "complete",
+    "e4_natural_conflict_results": "partial",
+    "e5_rq2_human_ci": "partial"
+  },
+  "complete_prediction_sets": [
+    "bert_seed42",
+    "bert_seed1",
+    "bert_seed7",
+    "bert_seed2024",
+    "bert_seed123",
+    "extended_seed42",
+    "extended_seed1",
+    "extended_seed7",
+    "extended_seed2024",
+    "extended_seed123",
+    "roberta_seed42",
+    "roberta_seed1",
+    "roberta_seed7",
+    "roberta_seed2024",
+    "roberta_seed123",
+    "bert_baseline_seed42",
+    "bert_baseline_seed1",
+    "bert_baseline_seed7",
+    "bert_baseline_seed2024",
+    "bert_baseline_seed123",
+    "bert_baseline_seed2",
+    "bert_baseline_seed3",
+    "bert_baseline_seed5",
+    "bert_baseline_seed10",
+    "bert_baseline_seed50",
+    "bert_cca_sentiment_seed42",
+    "bert_cca_sentiment_seed1",
+    "bert_cca_sentiment_seed7",
+    "bert_cca_sentiment_seed2024",
+    "bert_cca_sentiment_seed123",
+    "bert_cca_sentiment_seed2",
+    "bert_cca_sentiment_seed3",
+    "bert_cca_sentiment_seed5",
+    "bert_cca_sentiment_seed10",
+    "bert_cca_sentiment_seed50",
+    "bert_ctrl_neutral_seed42",
+    "bert_ctrl_neutral_seed1",
+    "bert_ctrl_neutral_seed7",
+    "bert_ctrl_neutral_seed2024",
+    "bert_ctrl_neutral_seed123",
+    "bert_ctrl_neutral_seed2",
+    "bert_ctrl_neutral_seed3",
+    "bert_ctrl_neutral_seed5",
+    "bert_ctrl_neutral_seed10",
+    "bert_ctrl_neutral_seed50",
+    "roberta_baseline_seed42",
+    "roberta_baseline_seed1",
+    "roberta_baseline_seed7",
+    "roberta_baseline_seed2024",
+    "roberta_baseline_seed123",
+    "roberta_baseline_seed2",
+    "roberta_baseline_seed3",
+    "roberta_baseline_seed5",
+    "roberta_baseline_seed10",
+    "roberta_baseline_seed50",
+    "roberta_cca_sentiment_seed42",
+    "roberta_cca_sentiment_seed1",
+    "roberta_cca_sentiment_seed7",
+    "roberta_cca_sentiment_seed2024",
+    "roberta_cca_sentiment_seed123",
+    "roberta_cca_sentiment_seed2",
+    "roberta_cca_sentiment_seed3",
+    "roberta_cca_sentiment_seed5",
+    "roberta_cca_sentiment_seed10",
+    "roberta_cca_sentiment_seed50",
+    "roberta_ctrl_neutral_seed42",
+    "roberta_ctrl_neutral_seed1",
+    "roberta_ctrl_neutral_seed7",
+    "roberta_ctrl_neutral_seed2024",
+    "roberta_ctrl_neutral_seed123",
+    "roberta_ctrl_neutral_seed2",
+    "roberta_ctrl_neutral_seed3",
+    "roberta_ctrl_neutral_seed5",
+    "roberta_ctrl_neutral_seed10",
+    "roberta_ctrl_neutral_seed50",
+    "vader"
+  ],
+  "missing_prediction_folders": {},
+  "input_sha256": {
+    "outputs/APIN-D-26-13472_revision/analysis/supp_probes/intervention_medial_seen.csv": "53c89e2f53066a97648ca225cda4be5cf1a6221f9032ea89543bf266fa092577",
+    "outputs/APIN-D-26-13472_revision/analysis/supp_probes/intervention_trailing_unseen.csv": "8fb8ed1b9786b64d6ee79611dff67e578d0db1b27443fa3f2e4d826392c15944",
+    "outputs/APIN-D-26-13472_revision/analysis/supp_probes/control_augmentation_config.json": "4edfff5d4c1fb02da11c876ba4e6ae03c442b6eff267d53987ff59b52a15b19a",
+    "outputs/APIN-D-26-13472_revision/analysis/supp_probes/intervention_unseen_initial.csv": "fad333648da16cf9dc7ef84c07dcf79757c3c2e585a04d97e8329e75871c91c7",
+    "outputs/APIN-D-26-13472_revision/analysis/supp_probes/intervention_trailing_seen.csv": "9441fa30cb403ca621311768d00e3aa5d14af2e16b0705882bd83c4e0ad438d0",
+    "outputs/APIN-D-26-13472_revision/analysis/supp_probes/intervention_medial_unseen.csv": "e6e7a14ecde3030d3bff440ba974d4a63b995bc8a51c758002fba6e83518be2f",
+    "outputs/APIN-D-26-13472_revision/analysis/supp_outputs/source_check/restaurant.xml": "223601da1bded6caa4ef9cf91a7007578141ca6d8ed50d5a5c217565f89d2fc5",
+    "outputs/APIN-D-26-13472_revision/analysis/supp_outputs/source_check/laptop.xml": "efec2ed73b4efb83b47c697114d800149c558118884afa80362a6e975ba7248c",
+    "sarcasm-cue-reliance/data/intervention.csv": "753c36836532737faf6a6ac55348e0c5cfc9985c4e72135e6b769ecd21af319b",
+    "sarcasm-cue-reliance/data/final/train.csv": "991d022257f7abbfe646a24cd50b7bcbd64b8912b1173b5ba7335a360945df8e",
+    "sarcasm-cue-reliance/data/final/test.csv": "21c2d98a076e0f94baabd35e7202ec7c39f73c30e55596a6dc7e2b75dff90ef2",
+    "sarcasm-cue-reliance/data/semeval_laptop.csv": "e4b7e794570078bd3985e31fb91acf570b3f8ce37f4e71d8194fd41cf7c334ae",
+    "sarcasm-cue-reliance/data/semeval_restaurant.csv": "639848f6ae7486c7ed50dd49b25c29c6635045288f59ab7a5beb2e3183152457",
+    "sarcasm-cue-reliance/data/filatova_sarcasm.csv": "3f52f58f875387c91e3ab9ce22522ba3191e0bedce980fd48a47450aecf38f0d",
+    "sarcasm-cue-reliance/data/mixed_sentiment.csv": "0a4b53382074a9426bbdabc3e3f236fb1a6c75b679faeeed503814cd8b921eae",
+    "manual labeling/sarcasm_annotatorA_\u539f\u7248\u5df2\u6309\u4e2d\u6587\u6807\u6ce8\u56de\u586b.xlsx": "ed5001abd3bc8e31699f200f32e19a61a5cbfff2adaee0d8be4da83a684e6cd2",
+    "manual labeling/sarcasm_annotatorB(1)(1).xlsx": "d43ac124245b580da16141c3e81ae48b96ecedc5e6190525f0fbdbbf062ee262",
+    "manual labeling/mixed_annotatorB111(1).xlsx": "70d883857e3c3b3aa0840988be9c723e23049507358b959db745fa61b451c2a9",
+    "manual labeling/mixed_annotatorA.xlsx": "62a7a67adb80f67ce80c4fd416a6569c7ca17a737e333187e4af0754138de4fd",
+    "filatova/five_labels_plus_stars.xlsx": "fbd0a69b6b00d572e9675df078fd2105c9010ecb59dd582f6c15dfe944c6ab44",
+    "filatova/sarcasm_lines.txt": "2c1424119e097ee258ceb4c58d6255d0dde2500e66d6935d61d41918a654c013"
+  }
+}

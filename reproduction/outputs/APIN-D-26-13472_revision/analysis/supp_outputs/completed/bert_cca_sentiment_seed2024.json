@@ -1,0 +1,8 @@
+{
+  "run": "bert_cca_sentiment_seed2024",
+  "also_used_for": null,
+  "seconds": 393.5,
+  "completed": "2026-12-05T20:08:30.877256+08:00",
+  "device": "mps",
+  "torch": "2.9.1"
+}

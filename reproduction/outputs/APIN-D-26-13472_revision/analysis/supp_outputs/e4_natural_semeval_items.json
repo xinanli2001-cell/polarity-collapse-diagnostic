@@ -1,0 +1,40 @@
+{
+  "source_files": {
+    "laptop": "sarcasm-cue-reliance/data/semeval_laptop.csv",
+    "restaurant": "sarcasm-cue-reliance/data/semeval_restaurant.csv"
+  },
+  "rules": {
+    "polar_labels": [
+      "positive",
+      "negative"
+    ],
+    "mixed_aspect_sentences_excluded": true,
+    "strong_vader_threshold": 1.8,
+    "negation_window_tokens": 3,
+    "initial_window_tokens": 5,
+    "text_editing": false,
+    "xml_provenance_check": "Any XML sentence containing aspectTerm polarity=conflict was excluded."
+  },
+  "counts": {
+    "laptop": {
+      "polar_sentence_candidates": 1087,
+      "excluded_xml_polarity_conflict": 14,
+      "natural_conflict": 66,
+      "conflict_free": 1021
+    },
+    "restaurant": {
+      "polar_sentence_candidates": 1383,
+      "excluded_xml_polarity_conflict": 31,
+      "conflict_free": 1302,
+      "natural_conflict": 81
+    }
+  },
+  "n_selected": 2470,
+  "n_unique_item_ids": 2470,
+  "cross_domain_duplicate_texts": 0,
+  "limitations": [
+    "SemEval is aspect-level; this file keeps only sentences whose retained aspect labels are uniformly positive or uniformly negative, and independently excludes XML sentences marked polarity=conflict in the source XML.",
+    "VADER lexical cues are a screening proxy, not a human annotation of sarcasm or pragmatic sentiment.",
+    "Conflict-free controls are drawn from the same source exports but are not propensity-matched on length, aspect, or domain."
+  ]
+}

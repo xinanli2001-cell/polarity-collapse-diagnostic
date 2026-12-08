@@ -1,0 +1,8 @@
+{
+  "run": "roberta_cca_sentiment_seed2024",
+  "also_used_for": null,
+  "seconds": 435.7,
+  "completed": "2026-12-05T23:08:50.303012+08:00",
+  "device": "mps",
+  "torch": "2.9.1"
+}

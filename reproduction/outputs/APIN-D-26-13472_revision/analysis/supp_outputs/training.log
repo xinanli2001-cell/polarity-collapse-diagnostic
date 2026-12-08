@@ -1,0 +1,1427 @@
+2026-12-05T16:26:29+08:00 START 1/65 bert_seed42
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 10518.53it/s]
+[1mBertModel LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+2026-12-05T16:26:57+08:00 epoch 1/5 loss=1.124493
+2026-12-05T16:27:25+08:00 epoch 2/5 loss=0.907795
+2026-12-05T16:27:53+08:00 epoch 3/5 loss=0.616207
+2026-12-05T16:28:23+08:00 epoch 4/5 loss=0.369817
+2026-12-05T16:28:54+08:00 epoch 5/5 loss=0.320789
+2026-12-05T16:30:44+08:00 DONE 1/65 bert_seed42 254.9s
+2026-12-05T16:30:44+08:00 START 2/65 bert_seed1
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 6872.51it/s]
+[1mBertModel LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+2026-12-05T16:31:27+08:00 epoch 1/5 loss=1.081567
+2026-12-05T16:32:04+08:00 epoch 2/5 loss=0.862766
+2026-12-05T16:32:42+08:00 epoch 3/5 loss=0.541030
+2026-12-05T16:33:20+08:00 epoch 4/5 loss=0.252527
+2026-12-05T16:33:58+08:00 epoch 5/5 loss=0.176199
+2026-12-05T16:36:07+08:00 DONE 2/65 bert_seed1 323.8s
+2026-12-05T16:36:07+08:00 START 3/65 bert_seed7
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 9486.68it/s]
+[1mBertModel LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+2026-12-05T16:36:50+08:00 epoch 1/5 loss=1.034859
+2026-12-05T16:37:30+08:00 epoch 2/5 loss=0.943037
+2026-12-05T16:38:10+08:00 epoch 3/5 loss=0.625351
+2026-12-05T16:38:52+08:00 epoch 4/5 loss=0.488417
+2026-12-05T16:39:33+08:00 epoch 5/5 loss=0.304208
+2026-12-05T16:41:52+08:00 DONE 3/65 bert_seed7 344.4s
+2026-12-05T16:41:52+08:00 START 4/65 bert_seed2024
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 8397.72it/s]
+[1mBertModel LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+2026-12-05T16:42:38+08:00 epoch 1/5 loss=1.099221
+2026-12-05T16:43:19+08:00 epoch 2/5 loss=0.842428
+2026-12-05T16:44:02+08:00 epoch 3/5 loss=0.508987
+2026-12-05T16:44:46+08:00 epoch 4/5 loss=0.338357
+2026-12-05T16:45:29+08:00 epoch 5/5 loss=0.208699
+2026-12-05T16:47:56+08:00 DONE 4/65 bert_seed2024 363.7s
+2026-12-05T16:47:56+08:00 START 5/65 bert_seed123
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 7089.25it/s]
+[1mBertModel LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+2026-12-05T16:48:44+08:00 epoch 1/5 loss=1.074439
+2026-12-05T16:49:27+08:00 epoch 2/5 loss=0.868388
+2026-12-05T16:50:11+08:00 epoch 3/5 loss=0.585899
+2026-12-05T16:50:54+08:00 epoch 4/5 loss=0.431745
+2026-12-05T16:51:38+08:00 epoch 5/5 loss=0.284871
+2026-12-05T16:54:05+08:00 DONE 5/65 bert_seed123 369.5s
+2026-12-05T16:54:05+08:00 START 6/65 extended_seed42
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 9569.23it/s]
+[1mBertModel LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+The new embeddings will be initialized from a multivariate normal distribution that has old embeddings' mean and covariance. As described in this article: https://nlp.stanford.edu/~johnhew/vocab-expansion.html. To disable this, use `mean_resizing=False`
+2026-12-05T16:54:55+08:00 epoch 1/5 loss=1.122139
+2026-12-05T16:55:39+08:00 epoch 2/5 loss=0.925728
+2026-12-05T16:56:22+08:00 epoch 3/5 loss=0.737887
+2026-12-05T16:57:06+08:00 epoch 4/5 loss=0.463680
+2026-12-05T16:57:49+08:00 epoch 5/5 loss=0.301774
+2026-12-05T17:00:12+08:00 DONE 6/65 extended_seed42 366.6s
+2026-12-05T17:00:12+08:00 START 7/65 extended_seed1
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 8950.18it/s]
+[1mBertModel LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+2026-12-05T17:01:02+08:00 epoch 1/5 loss=1.056242
+2026-12-05T17:01:45+08:00 epoch 2/5 loss=0.886406
+2026-12-05T17:02:29+08:00 epoch 3/5 loss=0.532028
+2026-12-05T17:03:15+08:00 epoch 4/5 loss=0.357423
+2026-12-05T17:03:58+08:00 epoch 5/5 loss=0.235570
+2026-12-05T17:06:25+08:00 DONE 7/65 extended_seed1 373.2s
+2026-12-05T17:06:25+08:00 START 8/65 extended_seed7
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 9586.71it/s]
+[1mBertModel LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+2026-12-05T17:07:16+08:00 epoch 1/5 loss=1.091591
+2026-12-05T17:08:00+08:00 epoch 2/5 loss=0.813254
+2026-12-05T17:08:44+08:00 epoch 3/5 loss=0.588497
+2026-12-05T17:09:29+08:00 epoch 4/5 loss=0.378833
+2026-12-05T17:10:15+08:00 epoch 5/5 loss=0.302672
+2026-12-05T17:12:44+08:00 DONE 8/65 extended_seed7 379.3s
+2026-12-05T17:12:44+08:00 START 9/65 extended_seed2024
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 8919.66it/s]
+[1mBertModel LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+2026-12-05T17:13:35+08:00 epoch 1/5 loss=1.067932
+2026-12-05T17:14:20+08:00 epoch 2/5 loss=0.872971
+2026-12-05T17:15:06+08:00 epoch 3/5 loss=0.693688
+2026-12-05T17:15:52+08:00 epoch 4/5 loss=0.595658
+2026-12-05T17:16:39+08:00 epoch 5/5 loss=0.401927
+2026-12-05T17:19:08+08:00 DONE 9/65 extended_seed2024 383.8s
+2026-12-05T17:19:08+08:00 START 10/65 extended_seed123
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 8098.21it/s]
+[1mBertModel LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+2026-12-05T17:20:01+08:00 epoch 1/5 loss=1.066304
+2026-12-05T17:20:46+08:00 epoch 2/5 loss=0.919649
+2026-12-05T17:21:31+08:00 epoch 3/5 loss=0.602642
+2026-12-05T17:22:17+08:00 epoch 4/5 loss=0.437103
+2026-12-05T17:23:02+08:00 epoch 5/5 loss=0.286774
+2026-12-05T17:25:35+08:00 DONE 10/65 extended_seed123 387.3s
+2026-12-05T17:25:35+08:00 START 11/65 roberta_seed42
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 8094.73it/s]
+[1mRobertaModel LOAD REPORT[0m from: roberta-base
+Key                             | Status     | 
+--------------------------------+------------+-
+lm_head.layer_norm.bias         | UNEXPECTED | 
+lm_head.bias                    | UNEXPECTED | 
+lm_head.layer_norm.weight       | UNEXPECTED | 
+lm_head.dense.weight            | UNEXPECTED | 
+roberta.embeddings.position_ids | UNEXPECTED | 
+lm_head.dense.bias              | UNEXPECTED | 
+pooler.dense.weight             | MISSING    | 
+pooler.dense.bias               | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-12-05T17:26:31+08:00 epoch 1/5 loss=1.112811
+2026-12-05T17:27:17+08:00 epoch 2/5 loss=1.071839
+2026-12-05T17:28:04+08:00 epoch 3/5 loss=0.758044
+2026-12-05T17:28:52+08:00 epoch 4/5 loss=0.394202
+2026-12-05T17:29:38+08:00 epoch 5/5 loss=0.278997
+2026-12-05T17:32:14+08:00 DONE 11/65 roberta_seed42 399.1s
+2026-12-05T17:32:14+08:00 START 12/65 roberta_seed1
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 2461.83it/s]
+[1mRobertaModel LOAD REPORT[0m from: roberta-base
+Key                             | Status     | 
+--------------------------------+------------+-
+lm_head.layer_norm.bias         | UNEXPECTED | 
+lm_head.bias                    | UNEXPECTED | 
+lm_head.layer_norm.weight       | UNEXPECTED | 
+lm_head.dense.weight            | UNEXPECTED | 
+roberta.embeddings.position_ids | UNEXPECTED | 
+lm_head.dense.bias              | UNEXPECTED | 
+pooler.dense.weight             | MISSING    | 
+pooler.dense.bias               | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-12-05T17:33:08+08:00 epoch 1/5 loss=1.116961
+2026-12-05T17:34:04+08:00 epoch 2/5 loss=1.033142
+2026-12-05T17:34:52+08:00 epoch 3/5 loss=0.800948
+2026-12-05T17:35:40+08:00 epoch 4/5 loss=0.514863
+2026-12-05T17:36:27+08:00 epoch 5/5 loss=0.324929
+2026-12-05T17:39:03+08:00 DONE 12/65 roberta_seed1 406.2s
+2026-12-05T17:39:03+08:00 START 13/65 roberta_seed7
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 8650.22it/s]
+[1mRobertaModel LOAD REPORT[0m from: roberta-base
+Key                             | Status     | 
+--------------------------------+------------+-
+lm_head.layer_norm.bias         | UNEXPECTED | 
+lm_head.bias                    | UNEXPECTED | 
+lm_head.layer_norm.weight       | UNEXPECTED | 
+lm_head.dense.weight            | UNEXPECTED | 
+roberta.embeddings.position_ids | UNEXPECTED | 
+lm_head.dense.bias              | UNEXPECTED | 
+pooler.dense.weight             | MISSING    | 
+pooler.dense.bias               | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-12-05T17:39:55+08:00 epoch 1/5 loss=1.176961
+2026-12-05T17:40:42+08:00 epoch 2/5 loss=0.956594
+2026-12-05T17:41:27+08:00 epoch 3/5 loss=0.651816
+2026-12-05T17:42:13+08:00 epoch 4/5 loss=0.363840
+2026-12-05T17:42:57+08:00 epoch 5/5 loss=0.339974
+2026-12-05T17:45:22+08:00 DONE 13/65 roberta_seed7 379.1s
+2026-12-05T17:45:22+08:00 START 14/65 roberta_seed2024
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 10282.84it/s]
+[1mRobertaModel LOAD REPORT[0m from: roberta-base
+Key                             | Status     | 
+--------------------------------+------------+-
+lm_head.layer_norm.bias         | UNEXPECTED | 
+lm_head.bias                    | UNEXPECTED | 
+lm_head.layer_norm.weight       | UNEXPECTED | 
+lm_head.dense.weight            | UNEXPECTED | 
+roberta.embeddings.position_ids | UNEXPECTED | 
+lm_head.dense.bias              | UNEXPECTED | 
+pooler.dense.weight             | MISSING    | 
+pooler.dense.bias               | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-12-05T17:46:16+08:00 epoch 1/5 loss=1.160725
+2026-12-05T17:47:01+08:00 epoch 2/5 loss=1.094794
+2026-12-05T17:47:47+08:00 epoch 3/5 loss=0.924852
+2026-12-05T17:48:32+08:00 epoch 4/5 loss=0.562083
+2026-12-05T17:49:17+08:00 epoch 5/5 loss=0.362065
+2026-12-05T19:09:14+08:00 DONE 14/65 roberta_seed2024 5032.2s
+2026-12-05T19:09:14+08:00 START 15/65 roberta_seed123
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 9728.47it/s]
+[1mRobertaModel LOAD REPORT[0m from: roberta-base
+Key                             | Status     | 
+--------------------------------+------------+-
+lm_head.layer_norm.bias         | UNEXPECTED | 
+lm_head.bias                    | UNEXPECTED | 
+lm_head.layer_norm.weight       | UNEXPECTED | 
+lm_head.dense.weight            | UNEXPECTED | 
+roberta.embeddings.position_ids | UNEXPECTED | 
+lm_head.dense.bias              | UNEXPECTED | 
+pooler.dense.weight             | MISSING    | 
+pooler.dense.bias               | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-12-05T19:09:42+08:00 epoch 1/5 loss=1.116708
+2026-12-05T19:10:09+08:00 epoch 2/5 loss=0.934641
+2026-12-05T19:10:38+08:00 epoch 3/5 loss=0.634756
+2026-12-05T19:11:26+08:00 epoch 4/5 loss=0.371999
+2026-12-05T19:12:18+08:00 epoch 5/5 loss=0.401405
+2026-12-05T19:14:39+08:00 DONE 15/65 roberta_seed123 324.6s
+2026-12-05T19:14:39+08:00 START 16/65 bert_cca_sentiment_seed42
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 9327.03it/s]
+[1mBertModel LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+2026-12-05T19:15:29+08:00 epoch 1/5 loss=1.123598
+2026-12-05T19:16:21+08:00 epoch 2/5 loss=0.937937
+2026-12-05T19:17:07+08:00 epoch 3/5 loss=0.704026
+2026-12-05T19:18:05+08:00 epoch 4/5 loss=0.440970
+2026-12-05T19:19:04+08:00 epoch 5/5 loss=0.356166
+2026-12-05T19:22:09+08:00 DONE 16/65 bert_cca_sentiment_seed42 449.5s
+2026-12-05T19:22:09+08:00 START 17/65 bert_ctrl_neutral_seed42
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 9879.81it/s]
+[1mBertModel LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+2026-12-05T19:23:11+08:00 epoch 1/5 loss=1.115825
+2026-12-05T19:24:14+08:00 epoch 2/5 loss=0.931997
+2026-12-05T19:25:21+08:00 epoch 3/5 loss=0.671630
+2026-12-05T19:26:21+08:00 epoch 4/5 loss=0.398330
+2026-12-05T19:27:20+08:00 epoch 5/5 loss=0.332011
+2026-12-05T19:30:52+08:00 DONE 17/65 bert_ctrl_neutral_seed42 523.1s
+2026-12-05T19:30:52+08:00 START 18/65 bert_cca_sentiment_seed1
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 8181.16it/s]
+[1mBertModel LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+2026-12-05T19:31:59+08:00 epoch 1/5 loss=1.083562
+2026-12-05T19:32:58+08:00 epoch 2/5 loss=0.854159
+2026-12-05T19:33:59+08:00 epoch 3/5 loss=0.555929
+2026-12-05T19:34:59+08:00 epoch 4/5 loss=0.270059
+2026-12-05T19:35:58+08:00 epoch 5/5 loss=0.160233
+2026-12-05T19:39:25+08:00 DONE 18/65 bert_cca_sentiment_seed1 513.4s
+2026-12-05T19:39:25+08:00 START 19/65 bert_ctrl_neutral_seed1
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 9445.67it/s]
+[1mBertModel LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+2026-12-05T19:40:32+08:00 epoch 1/5 loss=1.083408
+2026-12-05T19:41:30+08:00 epoch 2/5 loss=0.841128
+2026-12-05T19:42:34+08:00 epoch 3/5 loss=0.517812
+2026-12-05T19:43:34+08:00 epoch 4/5 loss=0.263364
+2026-12-05T19:44:26+08:00 epoch 5/5 loss=0.160801
+2026-12-05T19:47:12+08:00 DONE 19/65 bert_ctrl_neutral_seed1 466.8s
+2026-12-05T19:47:12+08:00 START 20/65 bert_cca_sentiment_seed7
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 8824.14it/s]
+[1mBertModel LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+2026-12-05T19:48:14+08:00 epoch 1/5 loss=1.050202
+2026-12-05T19:49:18+08:00 epoch 2/5 loss=0.891508
+2026-12-05T19:50:10+08:00 epoch 3/5 loss=0.545063
+2026-12-05T19:51:01+08:00 epoch 4/5 loss=0.361270
+2026-12-05T19:51:52+08:00 epoch 5/5 loss=0.226563
+2026-12-05T19:55:14+08:00 DONE 20/65 bert_cca_sentiment_seed7 481.7s
+2026-12-05T19:55:14+08:00 START 21/65 bert_ctrl_neutral_seed7
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 5575.78it/s]
+[1mBertModel LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+2026-12-05T19:56:15+08:00 epoch 1/5 loss=1.056062
+2026-12-05T19:56:59+08:00 epoch 2/5 loss=0.882613
+2026-12-05T19:57:46+08:00 epoch 3/5 loss=0.532297
+2026-12-05T19:58:31+08:00 epoch 4/5 loss=0.343835
+2026-12-05T19:59:17+08:00 epoch 5/5 loss=0.208174
+2026-12-05T20:01:57+08:00 DONE 21/65 bert_ctrl_neutral_seed7 403.2s
+2026-12-05T20:01:57+08:00 START 22/65 bert_cca_sentiment_seed2024
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 8695.98it/s]
+[1mBertModel LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+2026-12-05T20:02:47+08:00 epoch 1/5 loss=1.106939
+2026-12-05T20:03:32+08:00 epoch 2/5 loss=0.860429
+2026-12-05T20:04:18+08:00 epoch 3/5 loss=0.514884
+2026-12-05T20:05:03+08:00 epoch 4/5 loss=0.358773
+2026-12-05T20:05:54+08:00 epoch 5/5 loss=0.209292
+2026-12-05T20:08:30+08:00 DONE 22/65 bert_cca_sentiment_seed2024 393.5s
+2026-12-05T20:08:30+08:00 START 23/65 bert_ctrl_neutral_seed2024
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 7749.27it/s]
+[1mBertModel LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+2026-12-05T20:09:21+08:00 epoch 1/5 loss=1.093716
+2026-12-05T20:10:04+08:00 epoch 2/5 loss=0.837271
+2026-12-05T20:10:47+08:00 epoch 3/5 loss=0.495909
+2026-12-05T20:11:32+08:00 epoch 4/5 loss=0.330989
+2026-12-05T20:12:26+08:00 epoch 5/5 loss=0.188721
+2026-12-05T20:15:05+08:00 DONE 23/65 bert_ctrl_neutral_seed2024 395.1s
+2026-12-05T20:15:05+08:00 START 24/65 bert_cca_sentiment_seed123
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 9323.49it/s]
+[1mBertModel LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+2026-12-05T20:15:58+08:00 epoch 1/5 loss=1.071657
+2026-12-05T20:16:48+08:00 epoch 2/5 loss=0.878810
+2026-12-05T20:17:52+08:00 epoch 3/5 loss=0.603354
+2026-12-05T20:18:57+08:00 epoch 4/5 loss=0.442905
+2026-12-05T20:19:54+08:00 epoch 5/5 loss=0.298316
+2026-12-05T20:22:32+08:00 DONE 24/65 bert_cca_sentiment_seed123 446.6s
+2026-12-05T20:22:32+08:00 START 25/65 bert_ctrl_neutral_seed123
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 9744.86it/s]
+[1mBertModel LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+2026-12-05T20:23:23+08:00 epoch 1/5 loss=1.076560
+2026-12-05T20:24:16+08:00 epoch 2/5 loss=0.872216
+2026-12-05T20:25:03+08:00 epoch 3/5 loss=0.584586
+2026-12-05T20:25:55+08:00 epoch 4/5 loss=0.426305
+2026-12-05T20:26:44+08:00 epoch 5/5 loss=0.278789
+2026-12-05T20:29:51+08:00 DONE 25/65 bert_ctrl_neutral_seed123 438.6s
+2026-12-05T20:29:51+08:00 START 26/65 bert_baseline_seed2
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 3933.90it/s]
+[1mBertModel LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+2026-12-05T20:30:42+08:00 epoch 1/5 loss=1.064084
+2026-12-05T20:31:24+08:00 epoch 2/5 loss=0.935328
+2026-12-05T20:32:15+08:00 epoch 3/5 loss=0.669226
+2026-12-05T20:33:10+08:00 epoch 4/5 loss=0.446881
+2026-12-05T20:34:01+08:00 epoch 5/5 loss=0.338848
+2026-12-05T20:36:48+08:00 DONE 26/65 bert_baseline_seed2 417.8s
+2026-12-05T20:36:48+08:00 START 27/65 bert_cca_sentiment_seed2
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 9391.78it/s]
+[1mBertModel LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+2026-12-05T20:37:40+08:00 epoch 1/5 loss=1.058109
+2026-12-05T20:38:25+08:00 epoch 2/5 loss=0.936739
+2026-12-05T20:39:11+08:00 epoch 3/5 loss=0.707303
+2026-12-05T20:39:56+08:00 epoch 4/5 loss=0.519069
+2026-12-05T20:40:43+08:00 epoch 5/5 loss=0.401808
+2026-12-05T20:43:19+08:00 DONE 27/65 bert_cca_sentiment_seed2 390.5s
+2026-12-05T20:43:19+08:00 START 28/65 bert_ctrl_neutral_seed2
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 8876.41it/s]
+[1mBertModel LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+2026-12-05T20:44:17+08:00 epoch 1/5 loss=1.055801
+2026-12-05T20:45:11+08:00 epoch 2/5 loss=0.925876
+2026-12-05T20:46:03+08:00 epoch 3/5 loss=0.681163
+2026-12-05T20:46:50+08:00 epoch 4/5 loss=0.495934
+2026-12-05T20:47:39+08:00 epoch 5/5 loss=0.372838
+2026-12-05T20:50:11+08:00 DONE 28/65 bert_ctrl_neutral_seed2 412.2s
+2026-12-05T20:50:11+08:00 START 29/65 bert_baseline_seed3
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 7371.49it/s]
+[1mBertModel LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+2026-12-05T20:51:04+08:00 epoch 1/5 loss=1.076451
+2026-12-05T20:51:47+08:00 epoch 2/5 loss=0.895203
+2026-12-05T20:52:29+08:00 epoch 3/5 loss=0.815004
+2026-12-05T20:53:13+08:00 epoch 4/5 loss=0.542191
+2026-12-05T20:53:57+08:00 epoch 5/5 loss=0.406385
+2026-12-05T20:56:27+08:00 DONE 29/65 bert_baseline_seed3 375.4s
+2026-12-05T20:56:27+08:00 START 30/65 bert_cca_sentiment_seed3
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 8282.72it/s]
+[1mBertModel LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+2026-12-05T20:57:16+08:00 epoch 1/5 loss=1.078167
+2026-12-05T20:57:58+08:00 epoch 2/5 loss=0.914173
+2026-12-05T20:58:47+08:00 epoch 3/5 loss=0.823749
+2026-12-05T20:59:35+08:00 epoch 4/5 loss=0.555913
+2026-12-05T21:00:19+08:00 epoch 5/5 loss=0.417376
+2026-12-05T21:02:45+08:00 DONE 30/65 bert_cca_sentiment_seed3 375.9s
+2026-12-05T21:02:45+08:00 START 31/65 bert_ctrl_neutral_seed3
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 8545.08it/s]
+[1mBertModel LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+2026-12-05T21:03:35+08:00 epoch 1/5 loss=1.078645
+2026-12-05T21:04:17+08:00 epoch 2/5 loss=0.919099
+2026-12-05T21:05:00+08:00 epoch 3/5 loss=0.821142
+2026-12-05T21:05:43+08:00 epoch 4/5 loss=0.556172
+2026-12-05T21:06:27+08:00 epoch 5/5 loss=0.409101
+2026-12-05T21:08:52+08:00 DONE 31/65 bert_ctrl_neutral_seed3 367.1s
+2026-12-05T21:08:52+08:00 START 32/65 bert_baseline_seed5
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 8957.96it/s]
+[1mBertModel LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+2026-12-05T21:09:41+08:00 epoch 1/5 loss=1.100486
+2026-12-05T21:10:24+08:00 epoch 2/5 loss=0.925017
+2026-12-05T21:11:07+08:00 epoch 3/5 loss=0.696186
+2026-12-05T21:11:50+08:00 epoch 4/5 loss=0.465586
+2026-12-05T21:12:38+08:00 epoch 5/5 loss=0.371245
+2026-12-05T21:14:58+08:00 DONE 32/65 bert_baseline_seed5 366.0s
+2026-12-05T21:14:58+08:00 START 33/65 bert_cca_sentiment_seed5
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 9800.58it/s]
+[1mBertModel LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+2026-12-05T21:15:45+08:00 epoch 1/5 loss=1.109093
+2026-12-05T21:16:24+08:00 epoch 2/5 loss=0.946642
+2026-12-05T21:17:03+08:00 epoch 3/5 loss=0.720138
+2026-12-05T21:17:42+08:00 epoch 4/5 loss=0.500873
+2026-12-05T21:18:22+08:00 epoch 5/5 loss=0.401819
+2026-12-05T21:20:41+08:00 DONE 33/65 bert_cca_sentiment_seed5 343.6s
+2026-12-05T21:20:41+08:00 START 34/65 bert_ctrl_neutral_seed5
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 9708.70it/s]
+[1mBertModel LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+2026-12-05T21:21:32+08:00 epoch 1/5 loss=1.105064
+2026-12-05T21:22:26+08:00 epoch 2/5 loss=0.923702
+2026-12-05T21:23:21+08:00 epoch 3/5 loss=0.676726
+2026-12-05T21:24:16+08:00 epoch 4/5 loss=0.454153
+2026-12-05T21:25:11+08:00 epoch 5/5 loss=0.354818
+2026-12-05T21:28:01+08:00 DONE 34/65 bert_ctrl_neutral_seed5 439.5s
+2026-12-05T21:28:01+08:00 START 35/65 bert_baseline_seed10
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 9125.13it/s]
+[1mBertModel LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+2026-12-05T21:29:02+08:00 epoch 1/5 loss=1.119163
+2026-12-05T21:30:04+08:00 epoch 2/5 loss=0.848042
+2026-12-05T21:30:57+08:00 epoch 3/5 loss=0.593450
+2026-12-05T21:31:51+08:00 epoch 4/5 loss=0.364002
+2026-12-05T21:32:45+08:00 epoch 5/5 loss=0.280782
+2026-12-05T21:35:14+08:00 DONE 35/65 bert_baseline_seed10 433.1s
+2026-12-05T21:35:14+08:00 START 36/65 bert_cca_sentiment_seed10
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 5037.21it/s]
+[1mBertModel LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+2026-12-05T21:36:02+08:00 epoch 1/5 loss=1.107532
+2026-12-05T21:36:44+08:00 epoch 2/5 loss=0.832543
+2026-12-05T21:37:25+08:00 epoch 3/5 loss=0.585881
+2026-12-05T21:38:07+08:00 epoch 4/5 loss=0.361289
+2026-12-05T21:38:49+08:00 epoch 5/5 loss=0.288063
+2026-12-05T21:41:05+08:00 DONE 36/65 bert_cca_sentiment_seed10 350.9s
+2026-12-05T21:41:05+08:00 START 37/65 bert_ctrl_neutral_seed10
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 8938.67it/s]
+[1mBertModel LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+2026-12-05T21:41:52+08:00 epoch 1/5 loss=1.110312
+2026-12-05T21:42:34+08:00 epoch 2/5 loss=0.827924
+2026-12-05T21:43:14+08:00 epoch 3/5 loss=0.577387
+2026-12-05T21:43:56+08:00 epoch 4/5 loss=0.343420
+2026-12-05T21:44:42+08:00 epoch 5/5 loss=0.282980
+2026-12-05T21:47:39+08:00 DONE 37/65 bert_ctrl_neutral_seed10 394.1s
+2026-12-05T21:47:39+08:00 START 38/65 bert_baseline_seed50
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 8459.51it/s]
+[1mBertModel LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+2026-12-05T21:48:38+08:00 epoch 1/5 loss=1.107138
+2026-12-05T21:49:31+08:00 epoch 2/5 loss=0.837304
+2026-12-05T21:50:20+08:00 epoch 3/5 loss=0.508691
+2026-12-05T21:51:09+08:00 epoch 4/5 loss=0.338239
+2026-12-05T21:52:01+08:00 epoch 5/5 loss=0.239459
+2026-12-05T21:54:42+08:00 DONE 38/65 bert_baseline_seed50 423.0s
+2026-12-05T21:54:42+08:00 START 39/65 bert_cca_sentiment_seed50
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 9522.94it/s]
+[1mBertModel LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+2026-12-05T21:55:38+08:00 epoch 1/5 loss=1.103305
+2026-12-05T21:56:27+08:00 epoch 2/5 loss=0.837514
+2026-12-05T21:57:15+08:00 epoch 3/5 loss=0.548360
+2026-12-05T21:58:03+08:00 epoch 4/5 loss=0.377939
+2026-12-05T21:58:54+08:00 epoch 5/5 loss=0.293393
+2026-12-05T22:01:45+08:00 DONE 39/65 bert_cca_sentiment_seed50 423.3s
+2026-12-05T22:01:45+08:00 START 40/65 bert_ctrl_neutral_seed50
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 7457.37it/s]
+[1mBertModel LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+2026-12-05T22:02:41+08:00 epoch 1/5 loss=1.103098
+2026-12-05T22:03:30+08:00 epoch 2/5 loss=0.834608
+2026-12-05T22:04:17+08:00 epoch 3/5 loss=0.544107
+2026-12-05T22:05:04+08:00 epoch 4/5 loss=0.365827
+2026-12-05T22:05:52+08:00 epoch 5/5 loss=0.262209
+2026-12-05T22:08:37+08:00 DONE 40/65 bert_ctrl_neutral_seed50 412.2s
+2026-12-05T22:08:37+08:00 START 41/65 roberta_cca_sentiment_seed42
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 8385.80it/s]
+[1mRobertaModel LOAD REPORT[0m from: roberta-base
+Key                             | Status     | 
+--------------------------------+------------+-
+lm_head.layer_norm.bias         | UNEXPECTED | 
+lm_head.bias                    | UNEXPECTED | 
+lm_head.layer_norm.weight       | UNEXPECTED | 
+lm_head.dense.weight            | UNEXPECTED | 
+roberta.embeddings.position_ids | UNEXPECTED | 
+lm_head.dense.bias              | UNEXPECTED | 
+pooler.dense.weight             | MISSING    | 
+pooler.dense.bias               | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-12-05T22:09:34+08:00 epoch 1/5 loss=1.115899
+2026-12-05T22:10:31+08:00 epoch 2/5 loss=1.064444
+2026-12-05T22:11:25+08:00 epoch 3/5 loss=0.833442
+2026-12-05T22:12:20+08:00 epoch 4/5 loss=0.477086
+2026-12-05T22:13:06+08:00 epoch 5/5 loss=0.399206
+2026-12-05T22:15:36+08:00 DONE 41/65 roberta_cca_sentiment_seed42 419.0s
+2026-12-05T22:15:36+08:00 START 42/65 roberta_ctrl_neutral_seed42
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 4387.14it/s]
+[1mRobertaModel LOAD REPORT[0m from: roberta-base
+Key                             | Status     | 
+--------------------------------+------------+-
+lm_head.layer_norm.bias         | UNEXPECTED | 
+lm_head.bias                    | UNEXPECTED | 
+lm_head.layer_norm.weight       | UNEXPECTED | 
+lm_head.dense.weight            | UNEXPECTED | 
+roberta.embeddings.position_ids | UNEXPECTED | 
+lm_head.dense.bias              | UNEXPECTED | 
+pooler.dense.weight             | MISSING    | 
+pooler.dense.bias               | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-12-05T22:16:31+08:00 epoch 1/5 loss=1.113156
+2026-12-05T22:17:23+08:00 epoch 2/5 loss=1.056419
+2026-12-05T22:18:13+08:00 epoch 3/5 loss=0.787734
+2026-12-05T22:19:01+08:00 epoch 4/5 loss=0.435374
+2026-12-05T22:19:48+08:00 epoch 5/5 loss=0.297696
+2026-12-05T22:22:23+08:00 DONE 42/65 roberta_ctrl_neutral_seed42 406.2s
+2026-12-05T22:22:23+08:00 START 43/65 roberta_cca_sentiment_seed1
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 9516.04it/s]
+[1mRobertaModel LOAD REPORT[0m from: roberta-base
+Key                             | Status     | 
+--------------------------------+------------+-
+lm_head.layer_norm.bias         | UNEXPECTED | 
+lm_head.bias                    | UNEXPECTED | 
+lm_head.layer_norm.weight       | UNEXPECTED | 
+lm_head.dense.weight            | UNEXPECTED | 
+roberta.embeddings.position_ids | UNEXPECTED | 
+lm_head.dense.bias              | UNEXPECTED | 
+pooler.dense.weight             | MISSING    | 
+pooler.dense.bias               | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-12-05T22:23:16+08:00 epoch 1/5 loss=1.123387
+2026-12-05T22:24:08+08:00 epoch 2/5 loss=1.030197
+2026-12-05T22:24:57+08:00 epoch 3/5 loss=0.698141
+2026-12-05T22:25:45+08:00 epoch 4/5 loss=0.513938
+2026-12-05T22:26:34+08:00 epoch 5/5 loss=0.252939
+2026-12-05T22:29:08+08:00 DONE 43/65 roberta_cca_sentiment_seed1 405.7s
+2026-12-05T22:29:08+08:00 START 44/65 roberta_ctrl_neutral_seed1
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 9398.92it/s]
+[1mRobertaModel LOAD REPORT[0m from: roberta-base
+Key                             | Status     | 
+--------------------------------+------------+-
+lm_head.layer_norm.bias         | UNEXPECTED | 
+lm_head.bias                    | UNEXPECTED | 
+lm_head.layer_norm.weight       | UNEXPECTED | 
+lm_head.dense.weight            | UNEXPECTED | 
+roberta.embeddings.position_ids | UNEXPECTED | 
+lm_head.dense.bias              | UNEXPECTED | 
+pooler.dense.weight             | MISSING    | 
+pooler.dense.bias               | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-12-05T22:30:03+08:00 epoch 1/5 loss=1.122686
+2026-12-05T22:30:56+08:00 epoch 2/5 loss=1.011412
+2026-12-05T22:32:40+08:00 epoch 3/5 loss=0.703010
+2026-12-05T22:34:31+08:00 epoch 4/5 loss=0.491665
+2026-12-05T22:36:03+08:00 epoch 5/5 loss=0.303419
+2026-12-05T22:40:45+08:00 DONE 44/65 roberta_ctrl_neutral_seed1 696.5s
+2026-12-05T22:40:45+08:00 START 45/65 roberta_cca_sentiment_seed7
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 8496.87it/s]
+[1mRobertaModel LOAD REPORT[0m from: roberta-base
+Key                             | Status     | 
+--------------------------------+------------+-
+lm_head.layer_norm.bias         | UNEXPECTED | 
+lm_head.bias                    | UNEXPECTED | 
+lm_head.layer_norm.weight       | UNEXPECTED | 
+lm_head.dense.weight            | UNEXPECTED | 
+roberta.embeddings.position_ids | UNEXPECTED | 
+lm_head.dense.bias              | UNEXPECTED | 
+pooler.dense.weight             | MISSING    | 
+pooler.dense.bias               | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-12-05T22:42:29+08:00 epoch 1/5 loss=1.183295
+2026-12-05T22:44:07+08:00 epoch 2/5 loss=1.048765
+2026-12-05T22:45:45+08:00 epoch 3/5 loss=0.643515
+2026-12-05T22:47:25+08:00 epoch 4/5 loss=0.323990
+2026-12-05T22:48:55+08:00 epoch 5/5 loss=0.321804
+2026-12-05T22:53:21+08:00 DONE 45/65 roberta_cca_sentiment_seed7 756.0s
+2026-12-05T22:53:21+08:00 START 46/65 roberta_ctrl_neutral_seed7
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 9317.94it/s]
+[1mRobertaModel LOAD REPORT[0m from: roberta-base
+Key                             | Status     | 
+--------------------------------+------------+-
+lm_head.layer_norm.bias         | UNEXPECTED | 
+lm_head.bias                    | UNEXPECTED | 
+lm_head.layer_norm.weight       | UNEXPECTED | 
+lm_head.dense.weight            | UNEXPECTED | 
+roberta.embeddings.position_ids | UNEXPECTED | 
+lm_head.dense.bias              | UNEXPECTED | 
+pooler.dense.weight             | MISSING    | 
+pooler.dense.bias               | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-12-05T22:54:37+08:00 epoch 1/5 loss=1.185233
+2026-12-05T22:55:38+08:00 epoch 2/5 loss=0.996880
+2026-12-05T22:56:36+08:00 epoch 3/5 loss=0.598812
+2026-12-05T22:57:34+08:00 epoch 4/5 loss=0.358152
+2026-12-05T22:58:30+08:00 epoch 5/5 loss=0.367720
+2026-12-05T23:01:34+08:00 DONE 46/65 roberta_ctrl_neutral_seed7 493.1s
+2026-12-05T23:01:34+08:00 START 47/65 roberta_cca_sentiment_seed2024
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 8651.76it/s]
+[1mRobertaModel LOAD REPORT[0m from: roberta-base
+Key                             | Status     | 
+--------------------------------+------------+-
+lm_head.layer_norm.bias         | UNEXPECTED | 
+lm_head.bias                    | UNEXPECTED | 
+lm_head.layer_norm.weight       | UNEXPECTED | 
+lm_head.dense.weight            | UNEXPECTED | 
+roberta.embeddings.position_ids | UNEXPECTED | 
+lm_head.dense.bias              | UNEXPECTED | 
+pooler.dense.weight             | MISSING    | 
+pooler.dense.bias               | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-12-05T23:02:39+08:00 epoch 1/5 loss=1.162910
+2026-12-05T23:03:38+08:00 epoch 2/5 loss=1.025822
+2026-12-05T23:04:38+08:00 epoch 3/5 loss=0.839202
+2026-12-05T23:05:38+08:00 epoch 4/5 loss=0.601868
+2026-12-05T23:06:30+08:00 epoch 5/5 loss=0.342531
+2026-12-05T23:08:50+08:00 DONE 47/65 roberta_cca_sentiment_seed2024 435.7s
+2026-12-05T23:08:50+08:00 START 48/65 roberta_ctrl_neutral_seed2024
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 9857.88it/s]
+[1mRobertaModel LOAD REPORT[0m from: roberta-base
+Key                             | Status     | 
+--------------------------------+------------+-
+lm_head.layer_norm.bias         | UNEXPECTED | 
+lm_head.bias                    | UNEXPECTED | 
+lm_head.layer_norm.weight       | UNEXPECTED | 
+lm_head.dense.weight            | UNEXPECTED | 
+roberta.embeddings.position_ids | UNEXPECTED | 
+lm_head.dense.bias              | UNEXPECTED | 
+pooler.dense.weight             | MISSING    | 
+pooler.dense.bias               | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-12-05T23:09:47+08:00 epoch 1/5 loss=1.160008
+2026-12-05T23:10:37+08:00 epoch 2/5 loss=1.030355
+2026-12-05T23:11:22+08:00 epoch 3/5 loss=0.864854
+2026-12-05T23:12:08+08:00 epoch 4/5 loss=0.546897
+2026-12-05T23:12:53+08:00 epoch 5/5 loss=0.333410
+2026-12-05T23:15:18+08:00 DONE 48/65 roberta_ctrl_neutral_seed2024 388.6s
+2026-12-05T23:15:18+08:00 START 49/65 roberta_cca_sentiment_seed123
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 8926.56it/s]
+[1mRobertaModel LOAD REPORT[0m from: roberta-base
+Key                             | Status     | 
+--------------------------------+------------+-
+lm_head.layer_norm.bias         | UNEXPECTED | 
+lm_head.bias                    | UNEXPECTED | 
+lm_head.layer_norm.weight       | UNEXPECTED | 
+lm_head.dense.weight            | UNEXPECTED | 
+roberta.embeddings.position_ids | UNEXPECTED | 
+lm_head.dense.bias              | UNEXPECTED | 
+pooler.dense.weight             | MISSING    | 
+pooler.dense.bias               | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-12-05T23:16:10+08:00 epoch 1/5 loss=1.115039
+2026-12-05T23:16:55+08:00 epoch 2/5 loss=0.955505
+2026-12-05T23:17:40+08:00 epoch 3/5 loss=0.685325
+2026-12-05T23:18:27+08:00 epoch 4/5 loss=0.377141
+2026-12-05T23:19:14+08:00 epoch 5/5 loss=0.368876
+2026-12-05T23:21:20+08:00 DONE 49/65 roberta_cca_sentiment_seed123 361.7s
+2026-12-05T23:21:20+08:00 START 50/65 roberta_ctrl_neutral_seed123
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 9701.63it/s]
+[1mRobertaModel LOAD REPORT[0m from: roberta-base
+Key                             | Status     | 
+--------------------------------+------------+-
+lm_head.layer_norm.bias         | UNEXPECTED | 
+lm_head.bias                    | UNEXPECTED | 
+lm_head.layer_norm.weight       | UNEXPECTED | 
+lm_head.dense.weight            | UNEXPECTED | 
+roberta.embeddings.position_ids | UNEXPECTED | 
+lm_head.dense.bias              | UNEXPECTED | 
+pooler.dense.weight             | MISSING    | 
+pooler.dense.bias               | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-12-05T23:22:00+08:00 epoch 1/5 loss=1.120564
+2026-12-05T23:22:38+08:00 epoch 2/5 loss=0.927906
+2026-12-05T23:23:15+08:00 epoch 3/5 loss=0.613221
+2026-12-05T23:23:52+08:00 epoch 4/5 loss=0.333205
+2026-12-05T23:24:31+08:00 epoch 5/5 loss=0.282857
+2026-12-05T23:26:33+08:00 DONE 50/65 roberta_ctrl_neutral_seed123 312.6s
+2026-12-05T23:26:33+08:00 START 51/65 roberta_baseline_seed2
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 9848.13it/s]
+[1mRobertaModel LOAD REPORT[0m from: roberta-base
+Key                             | Status     | 
+--------------------------------+------------+-
+lm_head.layer_norm.bias         | UNEXPECTED | 
+lm_head.bias                    | UNEXPECTED | 
+lm_head.layer_norm.weight       | UNEXPECTED | 
+lm_head.dense.weight            | UNEXPECTED | 
+roberta.embeddings.position_ids | UNEXPECTED | 
+lm_head.dense.bias              | UNEXPECTED | 
+pooler.dense.weight             | MISSING    | 
+pooler.dense.bias               | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-12-05T23:27:16+08:00 epoch 1/5 loss=1.085661
+2026-12-05T23:27:55+08:00 epoch 2/5 loss=1.000863
+2026-12-05T23:28:35+08:00 epoch 3/5 loss=0.824363
+2026-12-05T23:29:16+08:00 epoch 4/5 loss=0.584763
+2026-12-05T23:29:56+08:00 epoch 5/5 loss=0.332113
+2026-12-05T23:32:05+08:00 DONE 51/65 roberta_baseline_seed2 332.6s
+2026-12-05T23:32:05+08:00 START 52/65 roberta_cca_sentiment_seed2
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 8352.74it/s]
+[1mRobertaModel LOAD REPORT[0m from: roberta-base
+Key                             | Status     | 
+--------------------------------+------------+-
+lm_head.layer_norm.bias         | UNEXPECTED | 
+lm_head.bias                    | UNEXPECTED | 
+lm_head.layer_norm.weight       | UNEXPECTED | 
+lm_head.dense.weight            | UNEXPECTED | 
+roberta.embeddings.position_ids | UNEXPECTED | 
+lm_head.dense.bias              | UNEXPECTED | 
+pooler.dense.weight             | MISSING    | 
+pooler.dense.bias               | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-12-05T23:32:52+08:00 epoch 1/5 loss=1.087867
+2026-12-05T23:33:34+08:00 epoch 2/5 loss=0.985135
+2026-12-05T23:34:16+08:00 epoch 3/5 loss=0.652981
+2026-12-05T23:34:58+08:00 epoch 4/5 loss=0.407003
+2026-12-05T23:35:40+08:00 epoch 5/5 loss=0.279871
+2026-12-05T23:37:52+08:00 DONE 52/65 roberta_cca_sentiment_seed2 346.8s
+2026-12-05T23:37:52+08:00 START 53/65 roberta_ctrl_neutral_seed2
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 9995.01it/s]
+[1mRobertaModel LOAD REPORT[0m from: roberta-base
+Key                             | Status     | 
+--------------------------------+------------+-
+lm_head.layer_norm.bias         | UNEXPECTED | 
+lm_head.bias                    | UNEXPECTED | 
+lm_head.layer_norm.weight       | UNEXPECTED | 
+lm_head.dense.weight            | UNEXPECTED | 
+roberta.embeddings.position_ids | UNEXPECTED | 
+lm_head.dense.bias              | UNEXPECTED | 
+pooler.dense.weight             | MISSING    | 
+pooler.dense.bias               | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-12-05T23:38:40+08:00 epoch 1/5 loss=1.089498
+2026-12-05T23:39:25+08:00 epoch 2/5 loss=1.042280
+2026-12-05T23:40:09+08:00 epoch 3/5 loss=0.661280
+2026-12-05T23:40:51+08:00 epoch 4/5 loss=0.531457
+2026-12-05T23:41:32+08:00 epoch 5/5 loss=0.327558
+2026-12-05T23:43:49+08:00 DONE 53/65 roberta_ctrl_neutral_seed2 356.6s
+2026-12-05T23:43:49+08:00 START 54/65 roberta_baseline_seed3
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 9550.14it/s]
+[1mRobertaModel LOAD REPORT[0m from: roberta-base
+Key                             | Status     | 
+--------------------------------+------------+-
+lm_head.layer_norm.bias         | UNEXPECTED | 
+lm_head.bias                    | UNEXPECTED | 
+lm_head.layer_norm.weight       | UNEXPECTED | 
+lm_head.dense.weight            | UNEXPECTED | 
+roberta.embeddings.position_ids | UNEXPECTED | 
+lm_head.dense.bias              | UNEXPECTED | 
+pooler.dense.weight             | MISSING    | 
+pooler.dense.bias               | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-12-05T23:44:37+08:00 epoch 1/5 loss=1.114897
+2026-12-05T23:45:21+08:00 epoch 2/5 loss=0.970749
+2026-12-05T23:46:03+08:00 epoch 3/5 loss=0.886433
+2026-12-05T23:46:46+08:00 epoch 4/5 loss=0.714938
+2026-12-05T23:47:28+08:00 epoch 5/5 loss=0.456919
+2026-12-05T23:49:49+08:00 DONE 54/65 roberta_baseline_seed3 359.8s
+2026-12-05T23:49:49+08:00 START 55/65 roberta_cca_sentiment_seed3
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 9247.96it/s]
+[1mRobertaModel LOAD REPORT[0m from: roberta-base
+Key                             | Status     | 
+--------------------------------+------------+-
+lm_head.layer_norm.bias         | UNEXPECTED | 
+lm_head.bias                    | UNEXPECTED | 
+lm_head.layer_norm.weight       | UNEXPECTED | 
+lm_head.dense.weight            | UNEXPECTED | 
+roberta.embeddings.position_ids | UNEXPECTED | 
+lm_head.dense.bias              | UNEXPECTED | 
+pooler.dense.weight             | MISSING    | 
+pooler.dense.bias               | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-12-05T23:50:36+08:00 epoch 1/5 loss=1.119311
+2026-12-05T23:51:21+08:00 epoch 2/5 loss=0.999681
+2026-12-05T23:52:03+08:00 epoch 3/5 loss=0.850279
+2026-12-05T23:52:46+08:00 epoch 4/5 loss=0.710804
+2026-12-05T23:53:28+08:00 epoch 5/5 loss=0.482679
+2026-12-05T23:55:51+08:00 DONE 55/65 roberta_cca_sentiment_seed3 362.1s
+2026-12-05T23:55:51+08:00 START 56/65 roberta_ctrl_neutral_seed3
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 8756.38it/s]
+[1mRobertaModel LOAD REPORT[0m from: roberta-base
+Key                             | Status     | 
+--------------------------------+------------+-
+lm_head.layer_norm.bias         | UNEXPECTED | 
+lm_head.bias                    | UNEXPECTED | 
+lm_head.layer_norm.weight       | UNEXPECTED | 
+lm_head.dense.weight            | UNEXPECTED | 
+roberta.embeddings.position_ids | UNEXPECTED | 
+lm_head.dense.bias              | UNEXPECTED | 
+pooler.dense.weight             | MISSING    | 
+pooler.dense.bias               | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-12-05T23:56:40+08:00 epoch 1/5 loss=1.115935
+2026-12-05T23:57:26+08:00 epoch 2/5 loss=1.000395
+2026-12-05T23:58:09+08:00 epoch 3/5 loss=0.735606
+2026-12-05T23:58:52+08:00 epoch 4/5 loss=0.820133
+2026-12-05T23:59:37+08:00 epoch 5/5 loss=0.532245
+2026-12-06T00:01:57+08:00 DONE 56/65 roberta_ctrl_neutral_seed3 366.1s
+2026-12-06T00:01:57+08:00 START 57/65 roberta_baseline_seed5
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 9960.56it/s]
+[1mRobertaModel LOAD REPORT[0m from: roberta-base
+Key                             | Status     | 
+--------------------------------+------------+-
+lm_head.layer_norm.bias         | UNEXPECTED | 
+lm_head.bias                    | UNEXPECTED | 
+lm_head.layer_norm.weight       | UNEXPECTED | 
+lm_head.dense.weight            | UNEXPECTED | 
+roberta.embeddings.position_ids | UNEXPECTED | 
+lm_head.dense.bias              | UNEXPECTED | 
+pooler.dense.weight             | MISSING    | 
+pooler.dense.bias               | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-12-06T00:02:46+08:00 epoch 1/5 loss=1.136041
+2026-12-06T00:03:30+08:00 epoch 2/5 loss=1.014734
+2026-12-06T00:04:13+08:00 epoch 3/5 loss=0.676481
+2026-12-06T00:04:57+08:00 epoch 4/5 loss=0.330481
+2026-12-06T00:05:41+08:00 epoch 5/5 loss=0.308925
+2026-12-06T00:07:59+08:00 DONE 57/65 roberta_baseline_seed5 362.5s
+2026-12-06T00:07:59+08:00 START 58/65 roberta_cca_sentiment_seed5
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 9737.07it/s]
+[1mRobertaModel LOAD REPORT[0m from: roberta-base
+Key                             | Status     | 
+--------------------------------+------------+-
+lm_head.layer_norm.bias         | UNEXPECTED | 
+lm_head.bias                    | UNEXPECTED | 
+lm_head.layer_norm.weight       | UNEXPECTED | 
+lm_head.dense.weight            | UNEXPECTED | 
+roberta.embeddings.position_ids | UNEXPECTED | 
+lm_head.dense.bias              | UNEXPECTED | 
+pooler.dense.weight             | MISSING    | 
+pooler.dense.bias               | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-12-06T00:08:49+08:00 epoch 1/5 loss=1.133778
+2026-12-06T00:09:35+08:00 epoch 2/5 loss=1.003136
+2026-12-06T00:10:20+08:00 epoch 3/5 loss=0.675263
+2026-12-06T00:11:03+08:00 epoch 4/5 loss=0.365363
+2026-12-06T00:11:46+08:00 epoch 5/5 loss=0.249566
+2026-12-06T00:14:08+08:00 DONE 58/65 roberta_cca_sentiment_seed5 368.5s
+2026-12-06T00:14:08+08:00 START 59/65 roberta_ctrl_neutral_seed5
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 9319.73it/s]
+[1mRobertaModel LOAD REPORT[0m from: roberta-base
+Key                             | Status     | 
+--------------------------------+------------+-
+lm_head.layer_norm.bias         | UNEXPECTED | 
+lm_head.bias                    | UNEXPECTED | 
+lm_head.layer_norm.weight       | UNEXPECTED | 
+lm_head.dense.weight            | UNEXPECTED | 
+roberta.embeddings.position_ids | UNEXPECTED | 
+lm_head.dense.bias              | UNEXPECTED | 
+pooler.dense.weight             | MISSING    | 
+pooler.dense.bias               | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-12-06T00:14:56+08:00 epoch 1/5 loss=1.131896
+2026-12-06T00:15:40+08:00 epoch 2/5 loss=0.913080
+2026-12-06T00:16:23+08:00 epoch 3/5 loss=0.577856
+2026-12-06T00:17:06+08:00 epoch 4/5 loss=0.292260
+2026-12-06T00:17:48+08:00 epoch 5/5 loss=0.322184
+2026-12-06T00:20:09+08:00 DONE 59/65 roberta_ctrl_neutral_seed5 360.9s
+2026-12-06T00:20:09+08:00 START 60/65 roberta_baseline_seed10
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 10918.34it/s]
+[1mRobertaModel LOAD REPORT[0m from: roberta-base
+Key                             | Status     | 
+--------------------------------+------------+-
+lm_head.layer_norm.bias         | UNEXPECTED | 
+lm_head.bias                    | UNEXPECTED | 
+lm_head.layer_norm.weight       | UNEXPECTED | 
+lm_head.dense.weight            | UNEXPECTED | 
+roberta.embeddings.position_ids | UNEXPECTED | 
+lm_head.dense.bias              | UNEXPECTED | 
+pooler.dense.weight             | MISSING    | 
+pooler.dense.bias               | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-12-06T00:20:59+08:00 epoch 1/5 loss=1.102702
+2026-12-06T00:21:44+08:00 epoch 2/5 loss=1.041316
+2026-12-06T00:22:30+08:00 epoch 3/5 loss=0.750152
+2026-12-06T00:23:15+08:00 epoch 4/5 loss=0.481893
+2026-12-06T00:24:02+08:00 epoch 5/5 loss=0.277351
+2026-12-06T00:26:43+08:00 DONE 60/65 roberta_baseline_seed10 394.6s
+2026-12-06T00:26:43+08:00 START 61/65 roberta_cca_sentiment_seed10
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 8711.14it/s]
+[1mRobertaModel LOAD REPORT[0m from: roberta-base
+Key                             | Status     | 
+--------------------------------+------------+-
+lm_head.layer_norm.bias         | UNEXPECTED | 
+lm_head.bias                    | UNEXPECTED | 
+lm_head.layer_norm.weight       | UNEXPECTED | 
+lm_head.dense.weight            | UNEXPECTED | 
+roberta.embeddings.position_ids | UNEXPECTED | 
+lm_head.dense.bias              | UNEXPECTED | 
+pooler.dense.weight             | MISSING    | 
+pooler.dense.bias               | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-12-06T00:27:34+08:00 epoch 1/5 loss=1.099891
+2026-12-06T00:28:21+08:00 epoch 2/5 loss=1.034579
+2026-12-06T00:29:10+08:00 epoch 3/5 loss=0.789294
+2026-12-06T00:30:02+08:00 epoch 4/5 loss=0.523964
+2026-12-06T00:30:59+08:00 epoch 5/5 loss=0.314332
+2026-12-06T00:33:42+08:00 DONE 61/65 roberta_cca_sentiment_seed10 418.5s
+2026-12-06T00:33:42+08:00 START 62/65 roberta_ctrl_neutral_seed10
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 9240.62it/s]
+[1mRobertaModel LOAD REPORT[0m from: roberta-base
+Key                             | Status     | 
+--------------------------------+------------+-
+lm_head.layer_norm.bias         | UNEXPECTED | 
+lm_head.bias                    | UNEXPECTED | 
+lm_head.layer_norm.weight       | UNEXPECTED | 
+lm_head.dense.weight            | UNEXPECTED | 
+roberta.embeddings.position_ids | UNEXPECTED | 
+lm_head.dense.bias              | UNEXPECTED | 
+pooler.dense.weight             | MISSING    | 
+pooler.dense.bias               | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-12-06T00:34:33+08:00 epoch 1/5 loss=1.100688
+2026-12-06T00:35:18+08:00 epoch 2/5 loss=1.078043
+2026-12-06T00:36:02+08:00 epoch 3/5 loss=0.893957
+2026-12-06T00:36:45+08:00 epoch 4/5 loss=0.604224
+2026-12-06T00:37:29+08:00 epoch 5/5 loss=0.376754
+2026-12-06T00:39:51+08:00 DONE 62/65 roberta_ctrl_neutral_seed10 368.7s
+2026-12-06T00:39:51+08:00 START 63/65 roberta_baseline_seed50
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 9766.53it/s]
+[1mRobertaModel LOAD REPORT[0m from: roberta-base
+Key                             | Status     | 
+--------------------------------+------------+-
+lm_head.layer_norm.bias         | UNEXPECTED | 
+lm_head.bias                    | UNEXPECTED | 
+lm_head.layer_norm.weight       | UNEXPECTED | 
+lm_head.dense.weight            | UNEXPECTED | 
+roberta.embeddings.position_ids | UNEXPECTED | 
+lm_head.dense.bias              | UNEXPECTED | 
+pooler.dense.weight             | MISSING    | 
+pooler.dense.bias               | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-12-06T00:40:40+08:00 epoch 1/5 loss=1.097483
+2026-12-06T00:41:25+08:00 epoch 2/5 loss=0.967123
+2026-12-06T00:42:09+08:00 epoch 3/5 loss=0.614618
+2026-12-06T00:42:52+08:00 epoch 4/5 loss=0.454991
+2026-12-06T00:43:39+08:00 epoch 5/5 loss=0.509856
+2026-12-06T00:46:23+08:00 DONE 63/65 roberta_baseline_seed50 392.5s
+2026-12-06T00:46:23+08:00 START 64/65 roberta_cca_sentiment_seed50
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 9163.56it/s]
+[1mRobertaModel LOAD REPORT[0m from: roberta-base
+Key                             | Status     | 
+--------------------------------+------------+-
+lm_head.layer_norm.bias         | UNEXPECTED | 
+lm_head.bias                    | UNEXPECTED | 
+lm_head.layer_norm.weight       | UNEXPECTED | 
+lm_head.dense.weight            | UNEXPECTED | 
+roberta.embeddings.position_ids | UNEXPECTED | 
+lm_head.dense.bias              | UNEXPECTED | 
+pooler.dense.weight             | MISSING    | 
+pooler.dense.bias               | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-12-06T00:47:14+08:00 epoch 1/5 loss=1.099728
+2026-12-06T00:48:00+08:00 epoch 2/5 loss=0.968959
+2026-12-06T00:48:49+08:00 epoch 3/5 loss=0.676218
+2026-12-06T00:49:35+08:00 epoch 4/5 loss=0.504761
+2026-12-06T00:50:21+08:00 epoch 5/5 loss=0.453451
+2026-12-06T00:52:47+08:00 DONE 64/65 roberta_cca_sentiment_seed50 384.3s
+2026-12-06T00:52:47+08:00 START 65/65 roberta_ctrl_neutral_seed50
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 9672.10it/s]
+[1mRobertaModel LOAD REPORT[0m from: roberta-base
+Key                             | Status     | 
+--------------------------------+------------+-
+lm_head.layer_norm.bias         | UNEXPECTED | 
+lm_head.bias                    | UNEXPECTED | 
+lm_head.layer_norm.weight       | UNEXPECTED | 
+lm_head.dense.weight            | UNEXPECTED | 
+roberta.embeddings.position_ids | UNEXPECTED | 
+lm_head.dense.bias              | UNEXPECTED | 
+pooler.dense.weight             | MISSING    | 
+pooler.dense.bias               | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-12-06T00:53:37+08:00 epoch 1/5 loss=1.097079
+2026-12-06T00:54:23+08:00 epoch 2/5 loss=0.971515
+2026-12-06T00:55:08+08:00 epoch 3/5 loss=0.616468
+2026-12-06T00:55:52+08:00 epoch 4/5 loss=0.510336
+2026-12-06T00:56:37+08:00 epoch 5/5 loss=0.516163
+2026-12-06T00:59:01+08:00 DONE 65/65 roberta_ctrl_neutral_seed50 374.0s
+2026-12-06T00:59:01+08:00 All local neural predictions exported
